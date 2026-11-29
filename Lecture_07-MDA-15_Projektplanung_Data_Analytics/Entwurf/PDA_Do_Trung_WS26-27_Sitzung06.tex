@@ -1,0 +1,127 @@
+\documentclass[a4paper,9pt]{article}
+
+% Pakete
+\usepackage[utf8]{inputenc}
+\usepackage[ngerman]{babel}
+\usepackage[T1]{fontenc}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{csquotes}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{array}
+
+% Maximale Raumnutzung
+\geometry{a4paper, left=1.2cm, right=1.2cm, top=1.2cm, bottom=1.2cm}
+
+% Ultra-kompakte Abstände
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5pt}
+\linespread{0.95}
+\renewcommand{\arraystretch}{0.95}
+\setlist[itemize]{nosep, leftmargin=*, topsep=0pt, parsep=0pt}
+\setlist[enumerate]{nosep, leftmargin=*, topsep=0pt, parsep=0pt}
+
+% Kompakte Überschriften
+\usepackage{titlesec}
+\titlespacing*{\section}{0pt}{3pt}{1pt}
+\titlespacing*{\subsection}{0pt}{2pt}{1pt}
+\titleformat{\section}{\normalfont\normalsize\bfseries}{\thesection}{1em}{}
+
+\hypersetup{colorlinks=true, linkcolor=blue, urlcolor=blue, citecolor=blue}
+
+\begin{document}
+\pagestyle{empty}
+
+% Titelbereich
+\begin{center}
+\textbf{\large Projektplanung Data Analytics} \\
+\small Übungszettel 3.2 -- \enquote{Wir setzen um und dokumentieren.}, WiSe 2026/27 \\
+\textbf{Trung Do} | Matrikelnummer: 8229831
+\end{center}
+\vspace{-4mm}
+\noindent\rule{\textwidth}{0.3pt}
+
+% Teil A
+\section*{Teil A -- Durchführung, Datenerhebung und Analyse}
+
+\textbf{Frage 1: Ablauf und Zeitaufwand beider Protokollformen}
+
+Das Gruppenmeeting der Gruppe 11 fand am 22.11.2026 statt und dauerte 41 Minuten, sechs Personen nahmen teil. Person A schrieb manuell live mit und arbeitete das Protokoll danach aus, Person B erzeugte die KI-Fassung über Aufnahme mit Otter.ai, Transkript in Gemini und Nachbearbeitung. Die Nachbearbeitung zählt in beiden Bedingungen zum Zeitaufwand.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}llr@{}}
+\toprule
+Bedingung & Abschnitt & Dauer (min) \\
+\midrule
+Manuell & Mitschrift & 35 \\
+ & Nachbereitung & 63 \\
+ & \textbf{Summe} & \textbf{98} \\
+\midrule
+Automatisch & Einrichtung & 25 \\
+ & Verarbeitung (Gemini) & 10 \\
+ & Nachbearbeitung & 20 \\
+ & \textbf{Summe} & \textbf{55} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\emph{Schwierigkeiten manuell.} Die Beiträge waren nicht durchgehend zu verstehen, gleichzeitiges Zuhören und Mitschreiben ließ kaum Raum zum Nachfragen. Mehrere Passagen mussten nachbereitet werden, was den Zeitaufwand erklärt, Person A konnte sich nur eingeschränkt beteiligen.
+
+\emph{Schwierigkeiten automatisch.} Die Aufnahme lief ohne Unterbrechung. Aufwendig war die Auswahl eines kosten- und lizenzfrei verfügbaren Werkzeugs.
+
+\textbf{Frage 2: Messwerte für Vollständigkeit und Genauigkeit sowie Inter-Rater-Reliabilität}
+
+Person C und Person D bewerteten beide Protokolle unabhängig mit Schablone A (Vollständigkeit) und Schablone B (Genauigkeit), ohne Abgleich. Die Zuordnung der Inhalte folgt dem Messplan mit $N = 23$.
+
+Die Inter-Rater-Reliabilität wurde auf Ebene der Einzelurteile berechnet, nicht aus den Prozentwerten, weil diese Randverteilungen sind. Für die Vollständigkeit ist $\kappa$ ungewichtet, für die Genauigkeit linear gewichtet, weil dort drei Stufen vorliegen.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Messgröße & Bedingung & Person C & Person D & Spanne & $P_o$ & $N$ & $\kappa$ \\
+\midrule
+Vollständigkeit (\%) & manuell & 78,3 & 60,9 & 17,4 & 65,2\,\% & 23 & 0,21 \\
+Vollständigkeit (\%) & automatisch & 87,0 & 87,0 & 0,0 & 100,0\,\% & 23 & 1,00 \\
+Genauigkeit (\%) & manuell & 91,7 & 53,6 & 38,1 & 58,3\,\% & 12 & 0,06 \\
+Genauigkeit (\%) & automatisch & 97,5 & 95,2 & 2,3 & 92,5\,\% & 20 & $-0,07$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\emph{Schwierigkeiten.} Die Kriterien \enquote{erfasst} und \enquote{korrekt} sind auslegbar, daraus entstehen die großen Abstände in der manuellen Bedingung. Auffällig ist die automatische Genauigkeit. Bei hoher Übereinstimmung mit $P_o = 92,5\,\%$ liegt $\kappa$ mit $-0,07$ unter dem Zufallsniveau, weil beide Personen fast identische Randverteilungen erzeugt haben (Kappa-Paradox aus Sitzung 6).
+
+\noindent\rule{\textwidth}{0.3pt}
+
+% Teil B
+\section*{Teil B -- Reflexion des Vorgehens}
+
+\textbf{Frage 3: Abweichungen vom Messplan und vom Vorgehen aus Übungszettel 3.1}
+
+\begin{itemize}
+\item \emph{Grundgesamtheit der Vollständigkeit.} Person D ließ die Inhalte 22 und 23 (im Meeting nicht vorgestellt) leer und rechnete mit $N = 21$. Der Messplan verlangt $N = 23$, weil ein nicht besprochener Inhalt in beiden Protokollen als nicht erfasst gilt. Auf gemeinsamer Basis liegt die Vollständigkeit manuell bei 65,2\,\% statt 66,6\,\%, $\kappa$ steigt von 0,00 auf 0,21. Beide Zahlen werden berichtet.
+\item \emph{Bewertung ohne Kalibrierung.} In 3.1 war die Unabhängigkeit der beiden Bewertungen festgelegt, eine gemeinsame Kalibrierung am Beispiel nicht. Die Folge zeigt die manuelle Bedingung mit $\kappa = 0,21$ für die Vollständigkeit und 0,06 für die Genauigkeit.
+\item \emph{Teilnahme während der Messung.} Die manuelle Mitschrift band eine Person über die gesamte Dauer des Gesprächs. Das folgt aus dem Design und verändert die Bedingung selbst.
+\end{itemize}
+
+Bei einer Wiederholung würde ich unverständliche Aussagen sofort nachfragen lassen, die Kriterien vorab an zwei bis drei Beispielinhalten schärfen und die im Meeting nicht vorkommenden Items als nicht erfasst festlegen.
+
+\textbf{Frage 4: Projektplan aus 2.2 und tatsächlicher Verlauf}
+
+Der Plan stimmte in der Abfolge mit dem Verlauf überein. Abweichend war die Auflösung der Zeitplanung, weil der Plan aus 2.2 die Arbeit in Wochen zuordnete, die Fristen aber als Tagestermine vorlagen, etwa die Rohdaten am 23.11.2026 und die Abgabe am 24.11.2026. Wir mussten kleinteiliger takten und die Bewertung auf den Sonntagabend legen. Eine Rückwärtsplanung von den Abgabeterminen hätte die Puffer realistisch verteilt.
+
+\noindent\rule{\textwidth}{0.3pt}
+
+% Individueller Abschnitt
+\section*{Individueller Abschnitt}
+
+\textbf{Frage 5: Meine Rolle bei diesem Zettel}
+
+Ich war Person C, die erste der beiden unabhängigen Bewertenden. Ich habe beide Protokolle mit Schablone A und Schablone B bewertet und meine Urteile als \texttt{b1} eingebracht, ohne Abgleich mit Person D. Die vier $\kappa$-Werte habe ich aus den Einzelurteilen berechnet und dabei die Abweichung bei der Bezugsgröße aufgedeckt (Frage 3).
+
+\end{document}

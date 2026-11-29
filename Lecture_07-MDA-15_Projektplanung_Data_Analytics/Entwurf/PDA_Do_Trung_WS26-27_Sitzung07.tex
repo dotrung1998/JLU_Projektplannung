@@ -1,0 +1,121 @@
+\documentclass[a4paper,9pt]{article}
+
+% Pakete
+\usepackage[utf8]{inputenc}
+\usepackage[ngerman]{babel}
+\usepackage[T1]{fontenc}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{csquotes}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{array}
+
+% Maximale Raumnutzung
+\geometry{a4paper, left=1.2cm, right=1.2cm, top=1.2cm, bottom=1.2cm}
+
+% Ultra-kompakte Abstände
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5pt}
+\linespread{0.95}
+\renewcommand{\arraystretch}{0.95}
+\setlist[itemize]{nosep, leftmargin=*, topsep=0pt, parsep=0pt}
+\setlist[enumerate]{nosep, leftmargin=*, topsep=0pt, parsep=0pt}
+
+% Kompakte Überschriften
+\usepackage{titlesec}
+\titlespacing*{\section}{0pt}{3pt}{1pt}
+\titlespacing*{\subsection}{0pt}{2pt}{1pt}
+\titleformat{\section}{\normalfont\normalsize\bfseries}{\thesection}{1em}{}
+
+\hypersetup{colorlinks=true, linkcolor=blue, urlcolor=blue, citecolor=blue}
+
+\begin{document}
+\pagestyle{empty}
+
+% Titelbereich
+\begin{center}
+\textbf{\large Projektplanung Data Analytics} \\
+\small Übungszettel 4.1 -- \enquote{Was sagen unsere Ergebnisse und was nicht?}, WiSe 2026/27 \\
+\textbf{Trung Do} | Matrikelnummer: 8229831
+\end{center}
+\vspace{-4mm}
+\noindent\rule{\textwidth}{0.3pt}
+
+% Teil A
+\section*{Teil A -- Aggregierte Ergebnisdarstellung}
+
+\textbf{Frage 1: Aggregierte Messwerte aller Gruppen}
+
+Grundlage ist die Rohdatentabelle aller Gruppen. Je Messgröße gehen nur Gruppen mit vollständigen Werten in beiden Bedingungen ein, deshalb unterscheidet sich $N$: 18 beim Zeitaufwand, 16 bei Vollständigkeit und Genauigkeit. Fehlende Werte werden nicht ersetzt.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Messgröße & Bedingung & $N$ & Mittelwert & Standardabweichung & Median \\
+\midrule
+Zeitaufwand (mm:ss) & manuell & 18 & 84:23 & 26:29 & 76:30 \\
+Zeitaufwand (mm:ss) & automatisch & 18 & 51:56 & 56:10 & 28:00 \\
+Vollständigkeit (\%) & manuell & 16 & 85,74 & 8,02 & 85,26 \\
+Vollständigkeit (\%) & automatisch & 16 & 91,05 & 4,63 & 91,20 \\
+Genauigkeit (\%) & manuell & 16 & 89,36 & 6,18 & 89,65 \\
+Genauigkeit (\%) & automatisch & 16 & 95,35 & 3,97 & 96,55 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Frage 2: Visualisierung und wichtigste Befunde}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.25\textwidth]{Abb_Boxplot_Zeitaufwand.png}\hfill
+\includegraphics[width=0.25\textwidth]{Abb_Boxplot_Vollstaendigkeit.png}\hfill
+\includegraphics[width=0.25\textwidth]{Abb_Boxplot_Genauigkeit.png}
+
+{\footnotesize Boxplots je Messgröße und Bedingung. Linie: Median, Dreieck: Mittelwert, Kreise: Ausreißer.}
+\end{figure}
+
+Automatisch liegt der Zeitaufwand im Mittel und im Median deutlich unter der manuellen Bedingung, die Streuung ist dort größer und zwei Gruppen liegen mit etwa 180 und 195 Minuten weit über dem Rest. Bei Vollständigkeit und Genauigkeit dreht sich das Bild, die automatische Fassung erreicht höhere Mittelwerte und Mediane bei kleinerer Streuung, am deutlichsten bei der Genauigkeit.
+
+\noindent\rule{\textwidth}{0.3pt}
+
+% Teil B
+\section*{Teil B -- Statistische Einordnung und Interpretation}
+
+\textbf{Frage 3: Statistische Tests und Effektstärken}
+
+Die Normalität der Differenzen wurde mit dem Shapiro-Wilk-Test geprüft. Beim Zeitaufwand liegt $p = 0,0459$ unter 0,05, dort steht der Wilcoxon-Vorzeichen-Rang-Test, bei den Prozentgrößen der gepaarte $t$-Test. Alle Tests sind zweiseitig mit $\alpha = 0,05$. Cohen's $d$ ist mit $d = (M_{\mathrm{manuell}} - M_{\mathrm{automatisch}})/SD$ signiert, ein positiver Wert bedeutet einen höheren Wert in der manuellen Bedingung.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lrrlllrr@{}}
+\toprule
+Messgröße & $N$ & Shapiro-Wilk ($p$) & Test & Richtung & $p$-Wert & $d$ & signifikant \\
+\midrule
+Zeitaufwand (mm:ss) & 18 & 0,0459 & Wilcoxon & zweiseitig & 0,0208 & 0,6029 & ja \\
+Vollständigkeit (\%) & 16 & 0,2726 & $t$-Test gepaart & zweiseitig & 0,0118 & $-0,7160$ & ja \\
+Genauigkeit (\%) & 16 & 0,4822 & $t$-Test gepaart & zweiseitig & 0,0054 & $-0,8125$ & ja \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Alle drei Unterschiede sind signifikant. Der Zeitaufwand zeigt einen mittleren Effekt, die automatische Dokumentation spart im Durchschnitt rund 32 Minuten. Bei der Genauigkeit liegt mit $d = -0,81$ ein großer Effekt vor. Einschränkend gilt die kleine Stichprobe, ein signifikantes Ergebnis heißt bei $N = 16$ bis 18 nicht, dass der Effekt in jeder Gruppe wiederkehrt.
+
+\textbf{Frage 4: Was die Daten tragen und was nicht}
+
+Sicher sagen lässt sich, dass die automatische Protokollierung in dieser Stichprobe schneller war und vollständigere sowie genauere Protokolle erzeugt hat, damit sind die drei Alternativhypothesen aus 2.2 gestützt. Nicht tragen die Daten die Aussage, dass die automatische Fassung grundsätzlich überlegen ist. Dagegen sprechen drei Punkte. Die Verteilung der Gruppen ist nicht kontrolliert, es ist offen, wie viele Gruppen welches Werkzeug und welchen Prompt genutzt haben. Die Bewertung ist auslegbar, die Reliabilität der Gruppe 11 zeigt das mit $\kappa = 0,06$ für die manuelle Genauigkeit. Und der Zeitaufwand enthält die einmalige Einrichtung, die bei routinehafter Nutzung an Gewicht verliert. Andere Erklärungen sind die Erfahrung der mitschreibenden Person, die Werkzeugwahl und die Reihenfolge der Bewertung.
+
+\noindent\rule{\textwidth}{0.3pt}
+
+% Individueller Abschnitt
+\section*{Individueller Abschnitt}
+
+\textbf{Frage 5: Meine Rolle bei diesem Zettel}
+
+Ich war Person C, eine der beiden unabhängigen Bewertenden, die Werte der Gruppe 11 beruhen auf meinen Bewertungen mit Schablone A und B aus 3.2. Ich habe die aggregierte Tabelle gegen die Rohdatentabelle geprüft, vor allem die Bezugsgrößen $N = 18$ und $N = 16$ sowie die Trennung von Mittelwert und Median bei den Zeitwerten, und die Signatur der Effektstärken vereinheitlicht.
+
+\end{document}
