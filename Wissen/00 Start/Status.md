@@ -65,6 +65,16 @@ Seiten) und `…_Sitzung07` (4.1, zwei Seiten mit den drei Boxplots). Offen sind
 Abgaben in Stud.IP, 3.2 bis **01.12.**, 4.1 bis **08.12.**, sowie die Klärung der
 C/D-Zuordnung bei der manuellen Bedingung ([[Offene Entscheidungen]], Punkt 7).
 
+**Stand 29.11., 15:40:** Sebastian hat um 12:36 zwei Dateien geschickt:
+`Rohdatentabelle_aufbereitet.xlsx` (ein Blatt `Rohdaten`, Gruppen 1–18 und 20) und
+`Projektplanung Data Analytics - Übungszettel 4.1.ipynb` (Aufgaben 1–3 als Code). Beide liegen
+in `90 Anhänge/Gruppe/`; Inhalt, Gegenrechnung und Auffälligkeiten stehen in
+[[Sebastians Aufbereitung 4.1 (29-11)]]. Seine Tabelle reproduziert die Zahlen der eigenen
+4.1 exakt (84:23 / 51:56, d = 0,6029 / −0,7160 / −0,8125). Er bietet für den
+Abschlussbericht den Teil Aufbereitung und Begründung an ([[Offene Entscheidungen]],
+Punkt 8). Beide `Entwurf/`-`.tex` laufen mit pdfLaTeX durch (je eine Seite),
+die zweiseitigen Originale ebenfalls.
+
 **Stand 22.11., 12:05:** Das Meeting ist gelaufen (**10:14–10:55**, **n = 6**, N = 23).
 Beide Protokolle liegen vor: [[Aufnahme Auto Tianshu]] und [[Manuelles Protokoll 22-11]];
 Werkzeug **Otter.ai Pro Lite + Google Gemini Neon High** (kommerziell, 30 + 10 + 20 Min.).

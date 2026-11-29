@@ -86,3 +86,17 @@ Einzelurteilen beider Personen berechnet sind.
 Conceptboard nicht dauerhaft anders steht.
 
 **Blockiert:** nichts. Die Abgabe 3.2 bis 01.12. ist davon unabhängig.
+
+## 8. Wird Sebastians Aufbereitung die gemeinsame Grundlage für 4.1?
+
+**Stand 29.11.2026:** offen. Sebastian hat `Rohdatentabelle_aufbereitet.xlsx` und
+`… Übungszettel 4.1.ipynb` geschickt und bietet an, im Abschlussbericht den Teil
+Aufbereitung und Begründung zu übernehmen ([[Sebastians Aufbereitung 4.1 (29-11)]]).
+Seine Tabelle reproduziert die Zahlen der eigenen 4.1 exakt.
+
+**Empfehlung.** Tabelle als Datengrundlage und das Skript als Anhang-Code übernehmen, den
+Textteil vorher abgrenzen (wer schreibt Aufbereitung und Begründung, was steht schon in
+3.2) und die gemischte Bezugsgröße in der Zeile Gruppe 11 klären.
+
+**Blockiert:** ABSCHLUSSBERICHT (Aufbereitungsteil) und Anhang-Code, nicht die Abgaben
+3.2 und 4.1.
