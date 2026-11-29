@@ -1,12 +1,12 @@
 ---
 titel: "Gruppenmeeting Leitfragen PDA WiSe26-27"
-quelle: "00_Materialien/Planungsdokumente_für_Gruppenarbeit/Gruppenmeeting_Leitfragen_PDA_WiSe26-27.pdf"
-stand: 2026-11-22
+quelle: "00_Materialien/Planungsdokumente_für_Gruppenarbeit/Gruppenmeeting_Leitfragen_PDA_WiSe26-27.pdf"
+stand: 2026-11-13
 hash: 8c70e9337dd2
 automatisch: true
 ---
 
-> Automatisch eingelesen aus `00_Materialien/Planungsdokumente_für_Gruppenarbeit/Gruppenmeeting_Leitfragen_PDA_WiSe26-27.pdf` am 2026-11-22. Nicht bearbeiten —
+> Automatisch eingelesen aus `00_Materialien/Planungsdokumente_für_Gruppenarbeit/Gruppenmeeting_Leitfragen_PDA_WiSe26-27.pdf` am 2026-11-29. Nicht bearbeiten —
 > inhaltliche Arbeit gehört in die handgeschriebenen Notizen.
 
 # Gruppenmeeting Leitfragen PDA WiSe26-27 (Quelle)

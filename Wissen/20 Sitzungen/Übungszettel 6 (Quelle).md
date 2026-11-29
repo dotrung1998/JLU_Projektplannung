@@ -1,12 +1,12 @@
 ---
 titel: "Übungszettel 6"
-quelle: "00_Materialien/Übungszettel/PDA_Uebungszettel_6_WiSe26-27.pdf"
-stand: 2026-11-22
+quelle: "00_Materialien/Übungszettel/PDA_Uebungszettel_6_WiSe26-27.pdf"
+stand: 2026-11-17
 hash: 97fdb48c31e9
 automatisch: true
 ---
 
-> Automatisch eingelesen aus `00_Materialien/Übungszettel/PDA_Uebungszettel_6_WiSe26-27.pdf` am 2026-11-22. Nicht bearbeiten —
+> Automatisch eingelesen aus `00_Materialien/Übungszettel/PDA_Uebungszettel_6_WiSe26-27.pdf` am 2026-11-29. Nicht bearbeiten —
 > inhaltliche Arbeit gehört in die handgeschriebenen Notizen.
 
 # Übungszettel 6 (Quelle)

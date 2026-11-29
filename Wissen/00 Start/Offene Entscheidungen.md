@@ -71,3 +71,18 @@ in Stud.IP. Gesamtportfolio: aus den Einzelbeiträgen erstellt, ein Upload.
 zusätzlich archivieren.
 
 **Blockiert:** PORTFOLIO.
+
+## 7. Welche Bewertung gehört zu Person C, welche zu Person D?
+
+**Stand 29.11.2026:** offen. Der Gruppenentwurf zu 3.2 führt bei der **manuellen**
+Bedingung die Spalten C und D vertauscht (60,9 % bei C, 78,3 % bei D). Über die Zahl der
+erfassten Inhalte ist die Zuordnung eindeutig: C erfasst 18 bzw. 20 Inhalte, D 14 bzw. 20,
+und die Rechenwege im Entwurf (14/23 = 60,9 %, 16,5/18 = 91,7 %, 7,5/14 = 53,6 %,
+19,5/20 = 97,5 %) gehören zu C. Die κ-Werte hängen nicht davon ab, weil sie aus den
+Einzelurteilen beider Personen berechnet sind.
+
+**Empfehlung.** In der eigenen 3.2 nach den Schablonen zuordnen (so gesetzt, siehe
+[[Entscheidungen]]) und D kurz um Bestätigung bitten, damit die Gruppenfassung im
+Conceptboard nicht dauerhaft anders steht.
+
+**Blockiert:** nichts. Die Abgabe 3.2 bis 01.12. ist davon unabhängig.

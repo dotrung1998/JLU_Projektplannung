@@ -76,3 +76,19 @@ Danach `\section*{Teil A -- …}` und je Frage `\textbf{Frage N: …}`.
 - Keine Zahl ohne Quelle. `N = 11 + 2 × Zahl der Personen im Meeting`.
 - Werte der Gruppe stehen in [[Rohdaten]]; Board:
   <https://whiteboard.academiccloud.de/collaboard/17183>.
+
+## Lokaler Build mit `tectonic` (Stand 29.11.2026)
+
+`tectonic` ist XeTeX. Mit `inputenc` und `T1` setzt es ß als „SS“ („lieSS“, „MessgröSSe“).
+Deshalb wird eine Build-Kopie mit `fontspec` erzeugt, nie die Abgabedatei selbst:
+
+```latex
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,
+  ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]
+```
+
+Dafür in der Kopie `\usepackage[utf8]{inputenc}` und `\usepackage[T1]{fontenc}` entfernen,
+dann `tectonic -X compile _build_<name>.tex`. Das Seitenbild bleibt Computer Modern. Die
+Kopie wird nach dem Lauf gelöscht. Prüfen: Seitenzahl, keine `Overfull`-Warnung und
+`pdftotext <pdf> - | grep -c "ß"` größer als 0.

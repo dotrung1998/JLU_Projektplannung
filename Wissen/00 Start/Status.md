@@ -17,6 +17,7 @@ stand: 2026-11-23
 | Di 24.11.2026 | Abgabe Übungszettel 3.1 (Ordner `05_Woche`) + Sitzung 7 | ☑ 23.11. hochgeladen |
 | Di 01.12.2026 | Abgabe Übungszettel 3.2 (Ordner `06_Woche`) + vier IRR-Werte | ☐ |
 | Fr 04.12.2026, 10–12 | Sitzung 8, digital (verschoben vom 01.12.) | ☐ |
+| Di 08.12.2026 | Abgabe Übungszettel 4.1 (Ordner `07_Woche`) | ☐ |
 | Di 08.12.2026 | Sitzung 9: KI-Tools im akademischen Arbeiten I | ☐ |
 | Di 15.12.2026 | Sitzung 10: KI-Tools II, Abschluss — **Gesamtportfolio** | ☐ |
 
@@ -28,22 +29,31 @@ Dokumente. Letzter Termin ist der 15.12.2026; die Frist vorher beim Dozenten erf
 ([[Offene Entscheidungen]]).
 
 <!-- AUTO:START -->
-**Fristen (automatisch, Stand 2026-11-28)**
+**Fristen (automatisch, Stand 2026-11-29)**
 
 | Termin | Was | Abstand | Wer |
 |---|---|---|---|
 | 2026-11-22, 10:00 | Gruppenmeeting Gruppe 11 (Datenerhebung) | erledigt 22.11.2026 | team |
-| 2026-11-23, 12:00 | Rohdaten-Zeile Gruppe 11 im Conceptboard | **überfällig seit 5 T.** | team |
+| 2026-11-23, 12:00 | Rohdaten-Zeile Gruppe 11 im Conceptboard | **überfällig seit 6 T.** | team |
 | 2026-11-24 | Abgabe Übungszettel 3.1 (Ordner 05) | erledigt 23.11.2026 | person |
-| 2026-12-01 | Abgabe Übungszettel 3.2 (Ordner 06) und vier IRR-Werte | in 3 Tagen | person |
-| 2026-12-04, 10:00 | Sitzung 8: IMRAD und Diskussion, digital | in 6 Tagen | — |
-| 2026-12-08 | Sitzung 9: KI-Tools im akademischen Arbeiten I | in 10 Tagen | — |
-| 2026-12-15 | Gesamtportfolio in Stud.IP abgeben | in 17 Tagen | person |
+| 2026-12-01 | Abgabe Übungszettel 3.2 (Ordner 06) und vier IRR-Werte | in 2 Tagen | person |
+| 2026-12-04, 10:00 | Sitzung 8: IMRAD und Diskussion, digital | in 5 Tagen | — |
+| 2026-12-08 | Abgabe Übungszettel 4.1 (Ordner 07) | in 9 Tagen | person |
+| 2026-12-08 | Sitzung 9: KI-Tools im akademischen Arbeiten I | in 9 Tagen | — |
+| 2026-12-15 | Gesamtportfolio in Stud.IP abgeben | in 16 Tagen | person |
 
 Board: 11 von 20 Karten erledigt. Details in [[Board]], Quellenstand in [[Abgaben (auto)]].
 <!-- AUTO:END -->
 
 ## Nächste Aktion
+
+**Stand 29.11., 13:30:** Der Gruppenentwurf zu **3.2** (`06_Woche`, DOCX vom 29.11.) und der
+Entwurf zu **4.1** (`07_Woche`, DOCX vom 29.11.) sind eingelesen, dazu liegt
+`PDA_Uebungszettel_7_WiSe26-27.pdf` in `00_Materialien/Übungszettel/`. Beide eigenen
+Fassungen sind als `.tex` und `.pdf` gesetzt: `PDA_Do_Trung_WS26-27_Sitzung06` (3.2, zwei
+Seiten) und `…_Sitzung07` (4.1, zwei Seiten mit den drei Boxplots). Offen sind nur die
+Abgaben in Stud.IP, 3.2 bis **01.12.**, 4.1 bis **08.12.**, sowie die Klärung der
+C/D-Zuordnung bei der manuellen Bedingung ([[Offene Entscheidungen]], Punkt 7).
 
 **Stand 22.11., 12:05:** Das Meeting ist gelaufen (**10:14–10:55**, **n = 6**, N = 23).
 Beide Protokolle liegen vor: [[Aufnahme Auto Tianshu]] und [[Manuelles Protokoll 22-11]];
@@ -144,7 +154,8 @@ Die deutsche Sprechfassung für die Zusammenfassung der Sitzungen 2 und 3 liegt 
 | 03 | 2.1 „Was würde ich beim nächsten Mal anders machen?" | 10.11.2026 | `…Sitzung03.pdf` | abgegeben |
 | 04 | 2.2 „Was wollen wir eigentlich herausfinden?" | 17.11.2026 | `…Sitzung04.pdf` | abgegeben |
 | 05 | 3.1 „Wie messen wir, ob unsere Hypothese stimmt?" | 24.11.2026 | `…Sitzung05.tex` / `.pdf` | **abgegeben 23.11.** (korrekte PDF; falsche Datei noch im Ordner) |
-| 06 | 3.2 „Wir setzen um und dokumentieren." | 01.12.2026 | — | offen |
+| 06 | 3.2 „Wir setzen um und dokumentieren." | 01.12.2026 | `…Sitzung06.tex` / `.pdf` | **gesetzt 29.11.**, Abgabe in Stud.IP offen |
+| 07 | 4.1 „Was sagen unsere Ergebnisse und was nicht?" | 08.12.2026 | `…Sitzung07.tex` / `.pdf` | **gesetzt 29.11.**, Abgabe in Stud.IP offen |
 
 Für das Gesamtportfolio braucht jede Seite eine PDF. Aus 01 und 02 lässt sich mit
 `tectonic` eine erzeugen; das ist vor der Portfolio-Abgabe zu erledigen

@@ -1,6 +1,12 @@
 {
-  "stand": "2026-11-28 16:51",
+  "stand": "2026-11-29 13:21",
   "dateien": [
+    {
+      "pfad": ".DS_Store",
+      "status": "ausgeschlossen",
+      "ziel": "",
+      "grund": "macOS-Metadatei mit Fensterpositionen, kein fachlicher Inhalt"
+    },
     {
       "pfad": ".gitignore",
       "status": "ausgeschlossen",
@@ -50,25 +56,25 @@
       "grund": ""
     },
     {
-      "pfad": "00_Materialien/Planungsdokumente_für_Gruppenarbeit/Gruppenmeeting_Leitfragen_PDA_WiSe26-27.pdf",
+      "pfad": "00_Materialien/Planungsdokumente_für_Gruppenarbeit/Gruppenmeeting_Leitfragen_PDA_WiSe26-27.pdf",
       "status": "notiz",
       "ziel": "30 Gruppe/Quellen/Gruppenmeeting Leitfragen PDA WiSe26-27 (Quelle).md",
       "grund": ""
     },
     {
-      "pfad": "00_Materialien/Planungsdokumente_für_Gruppenarbeit/Messplan-Messvorgaben_Gruppenprojekt_PDA_WiSe26-27.pdf",
+      "pfad": "00_Materialien/Planungsdokumente_für_Gruppenarbeit/Messplan-Messvorgaben_Gruppenprojekt_PDA_WiSe26-27.pdf",
       "status": "notiz",
       "ziel": "30 Gruppe/Quellen/Messplan-Messvorgaben Gruppenprojekt PDA WiSe26-27 (Quelle).md",
       "grund": ""
     },
     {
-      "pfad": "00_Materialien/Planungsdokumente_für_Gruppenarbeit/Schablone_A_Vollstaendigkeit_PDA_WiSe26-27.docx",
+      "pfad": "00_Materialien/Planungsdokumente_für_Gruppenarbeit/Schablone_A_Vollstaendigkeit_PDA_WiSe26-27.docx",
       "status": "notiz",
       "ziel": "30 Gruppe/Quellen/Schablone A Vollstaendigkeit PDA WiSe26-27 (Quelle).md",
       "grund": ""
     },
     {
-      "pfad": "00_Materialien/Planungsdokumente_für_Gruppenarbeit/Schablone_B_Genauigkeit_PDA_WiSe26-27.docx",
+      "pfad": "00_Materialien/Planungsdokumente_für_Gruppenarbeit/Schablone_B_Genauigkeit_PDA_WiSe26-27.docx",
       "status": "notiz",
       "ziel": "30 Gruppe/Quellen/Schablone B Genauigkeit PDA WiSe26-27 (Quelle).md",
       "grund": ""
@@ -86,46 +92,52 @@
       "grund": ""
     },
     {
-      "pfad": "00_Materialien/archive_filelist.csv",
-      "status": "ausgeschlossen",
-      "ziel": "",
-      "grund": "Download-Liste des Lernportals (Name, Größe, Uploader, Downloadzahl, Datum, Pfad) — Metadaten zu den 19 PDFs, kein fachlicher Inhalt"
-    },
-    {
-      "pfad": "00_Materialien/Übungszettel/PDA_Uebungszettel_1_WiSe26-27.pdf",
+      "pfad": "00_Materialien/Übungszettel/PDA_Uebungszettel_1_WiSe26-27.pdf",
       "status": "notiz",
       "ziel": "20 Sitzungen/Übungszettel 1 (Quelle).md",
       "grund": ""
     },
     {
-      "pfad": "00_Materialien/Übungszettel/PDA_Uebungszettel_2_WiSe26-27.pdf",
+      "pfad": "00_Materialien/Übungszettel/PDA_Uebungszettel_2_WiSe26-27.pdf",
       "status": "notiz",
       "ziel": "20 Sitzungen/Übungszettel 2 (Quelle).md",
       "grund": ""
     },
     {
-      "pfad": "00_Materialien/Übungszettel/PDA_Uebungszettel_3_WiSe26-27.pdf",
+      "pfad": "00_Materialien/Übungszettel/PDA_Uebungszettel_3_WiSe26-27.pdf",
       "status": "notiz",
       "ziel": "20 Sitzungen/Übungszettel 3 (Quelle).md",
       "grund": ""
     },
     {
-      "pfad": "00_Materialien/Übungszettel/PDA_Uebungszettel_4_WiSe26-27.pdf",
+      "pfad": "00_Materialien/Übungszettel/PDA_Uebungszettel_4_WiSe26-27.pdf",
       "status": "notiz",
       "ziel": "20 Sitzungen/Übungszettel 4 (Quelle).md",
       "grund": ""
     },
     {
-      "pfad": "00_Materialien/Übungszettel/PDA_Uebungszettel_5_WiSe26-27.pdf",
+      "pfad": "00_Materialien/Übungszettel/PDA_Uebungszettel_5_WiSe26-27.pdf",
       "status": "notiz",
       "ziel": "20 Sitzungen/Übungszettel 5 (Quelle).md",
       "grund": ""
     },
     {
-      "pfad": "00_Materialien/Übungszettel/PDA_Uebungszettel_6_WiSe26-27.pdf",
+      "pfad": "00_Materialien/Übungszettel/PDA_Uebungszettel_6_WiSe26-27.pdf",
       "status": "notiz",
       "ziel": "20 Sitzungen/Übungszettel 6 (Quelle).md",
       "grund": ""
+    },
+    {
+      "pfad": "00_Materialien/Übungszettel/PDA_Uebungszettel_7_WiSe26-27.pdf",
+      "status": "notiz",
+      "ziel": "20 Sitzungen/Übungszettel 7 (Quelle).md",
+      "grund": ""
+    },
+    {
+      "pfad": "00_Materialien/archive_filelist.csv",
+      "status": "ausgeschlossen",
+      "ziel": "",
+      "grund": "Download-Liste des Lernportals (Name, Größe, Uploader, Downloadzahl, Datum, Pfad) — Metadaten zu den 19 PDFs, kein fachlicher Inhalt"
     },
     {
       "pfad": "00_Materialien.zip",
@@ -138,6 +150,12 @@
       "status": "ausgeschlossen",
       "ziel": "",
       "grund": "Arbeitsanweisung für dieses Projekt, kein Kursmaterial"
+    },
+    {
+      "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/.DS_Store",
+      "status": "ausgeschlossen",
+      "ziel": "",
+      "grund": "macOS-Metadatei mit Fensterpositionen, kein fachlicher Inhalt"
     },
     {
       "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/01_Woche-Portfolioabgabe/PDA_Do_Trung_WS26-27_Sitzung01.tex",
@@ -158,9 +176,27 @@
       "grund": ""
     },
     {
+      "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/04_Woche-Portfolioabgabe/.DS_Store",
+      "status": "ausgeschlossen",
+      "ziel": "",
+      "grund": "macOS-Metadatei mit Fensterpositionen, kein fachlicher Inhalt"
+    },
+    {
       "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/04_Woche-Portfolioabgabe/PDA_Do_Trung_WS26-27_Sitzung04.pdf",
       "status": "notiz",
       "ziel": "40 Portfolio/Abgaben/Sitzung 04 (Quelle).md",
+      "grund": ""
+    },
+    {
+      "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/05_Woche-Portfolioabgabe/PDA_Do_Trung_WS26-27_Sitzung05.pdf",
+      "status": "notiz",
+      "ziel": "40 Portfolio/Abgaben/Sitzung 05 (Quelle).md",
+      "grund": ""
+    },
+    {
+      "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/05_Woche-Portfolioabgabe/PDA_Do_Trung_WS26-27_Sitzung05.tex",
+      "status": "notiz",
+      "ziel": "40 Portfolio/Abgaben/Sitzung 05 (Quelle).md",
       "grund": ""
     },
     {
@@ -188,6 +224,60 @@
       "grund": ""
     },
     {
+      "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/06_Woche-Portfolioabgabe/PDA_Do_Trung_WS26-27_Sitzung06.pdf",
+      "status": "notiz",
+      "ziel": "40 Portfolio/Abgaben/Sitzung 06 (Quelle).md",
+      "grund": ""
+    },
+    {
+      "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/06_Woche-Portfolioabgabe/PDA_Do_Trung_WS26-27_Sitzung06.tex",
+      "status": "notiz",
+      "ziel": "40 Portfolio/Abgaben/Sitzung 06 (Quelle).md",
+      "grund": ""
+    },
+    {
+      "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/06_Woche-Portfolioabgabe/Projektplanung Data Analytics.docx",
+      "status": "notiz",
+      "ziel": "40 Portfolio/Abgaben/Sitzung 06 (Quelle).md",
+      "grund": ""
+    },
+    {
+      "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/07_Woche-Portfolioabgabe/Abb_Boxplot_Genauigkeit.png",
+      "status": "notiz",
+      "ziel": "40 Portfolio/Abgaben/Sitzung 07 (Quelle).md",
+      "grund": ""
+    },
+    {
+      "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/07_Woche-Portfolioabgabe/Abb_Boxplot_Vollstaendigkeit.png",
+      "status": "notiz",
+      "ziel": "40 Portfolio/Abgaben/Sitzung 07 (Quelle).md",
+      "grund": ""
+    },
+    {
+      "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/07_Woche-Portfolioabgabe/Abb_Boxplot_Zeitaufwand.png",
+      "status": "notiz",
+      "ziel": "40 Portfolio/Abgaben/Sitzung 07 (Quelle).md",
+      "grund": ""
+    },
+    {
+      "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/07_Woche-Portfolioabgabe/PDA_Do_Trung_WS26-27_Sitzung07.pdf",
+      "status": "notiz",
+      "ziel": "40 Portfolio/Abgaben/Sitzung 07 (Quelle).md",
+      "grund": ""
+    },
+    {
+      "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/07_Woche-Portfolioabgabe/PDA_Do_Trung_WS26-27_Sitzung07.tex",
+      "status": "notiz",
+      "ziel": "40 Portfolio/Abgaben/Sitzung 07 (Quelle).md",
+      "grund": ""
+    },
+    {
+      "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/07_Woche-Portfolioabgabe/Projektplanung Data Analytics.docx",
+      "status": "notiz",
+      "ziel": "40 Portfolio/Abgaben/Sitzung 07 (Quelle).md",
+      "grund": ""
+    },
+    {
       "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/archive_filelist.csv",
       "status": "ausgeschlossen",
       "ziel": "",
@@ -208,13 +298,14 @@
     "03",
     "04",
     "05",
-    "06"
+    "06",
+    "07"
   ],
   "wochen_ohne_frist": [],
   "zaehlung": {
-    "notiz": 25,
+    "notiz": 37,
     "manuell": 2,
-    "ausgeschlossen": 6,
+    "ausgeschlossen": 9,
     "unbekannt": 0
   }
 }

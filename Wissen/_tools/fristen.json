@@ -37,6 +37,13 @@
     "detail": "verschoben vom 01.12.2026"
   },
   {
+    "id": "UEZ41",
+    "datum": "2026-12-08",
+    "titel": "Abgabe Übungszettel 4.1 (Ordner 07)",
+    "wer": "person",
+    "detail": "aggregierte Auswertung aller Gruppen, drei Tests mit p-Wert und Effektstärke, individueller Abschnitt"
+  },
+  {
     "id": "SITZUNG09",
     "datum": "2026-12-08",
     "titel": "Sitzung 9: KI-Tools im akademischen Arbeiten I",

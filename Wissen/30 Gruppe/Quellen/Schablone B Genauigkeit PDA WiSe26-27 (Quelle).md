@@ -1,12 +1,12 @@
 ---
 titel: "Schablone B Genauigkeit PDA WiSe26-27"
-quelle: "00_Materialien/Planungsdokumente_für_Gruppenarbeit/Schablone_B_Genauigkeit_PDA_WiSe26-27.docx"
-stand: 2026-11-22
+quelle: "00_Materialien/Planungsdokumente_für_Gruppenarbeit/Schablone_B_Genauigkeit_PDA_WiSe26-27.docx"
+stand: 2026-11-13
 hash: 636389e7185f
 automatisch: true
 ---
 
-> Automatisch eingelesen aus `00_Materialien/Planungsdokumente_für_Gruppenarbeit/Schablone_B_Genauigkeit_PDA_WiSe26-27.docx` am 2026-11-22. Nicht bearbeiten —
+> Automatisch eingelesen aus `00_Materialien/Planungsdokumente_für_Gruppenarbeit/Schablone_B_Genauigkeit_PDA_WiSe26-27.docx` am 2026-11-29. Nicht bearbeiten —
 > inhaltliche Arbeit gehört in die handgeschriebenen Notizen.
 
 # Schablone B Genauigkeit PDA WiSe26-27 (Quelle)
@@ -24,19 +24,19 @@ Gruppe: ………… Bewertet von: ……………………………………
 
 Tabelle 1: Schablone B zur Klassifikation der Genauigkeit
 
-  -------------------------------------------------------------------------
-  Klassifikation   Definition                                      Punkte
-  ---------------- --------------------------------------------- ----------
-  Korrekt          Aussage trifft inhaltlich zu, keine               1
-                   Verzerrungen, präzise Wiedergabe.             
+  ------------------------------------------------------------------------
+  Klassifikation   Definition                                     Punkte
+  ---------------- -------------------------------------------- ----------
+  Korrekt          Aussage trifft inhaltlich zu, keine              1
+                   Verzerrungen, präzise Wiedergabe.            
 
-  Leicht verzerrt  Wesentliche Aussage stimmt, ein Detail ist       0,5
-                   ungenau oder die Zuordnung ist unklar.        
+  Leicht verzerrt  Wesentliche Aussage stimmt, ein Detail ist      0,5
+                   ungenau oder die Zuordnung ist unklar.       
 
-  Falsch oder      Aussage stimmt nicht oder steht im Protokoll,     0
-  erfunden         wurde aber nicht gesagt (Fehler, erfundener   
-                   Inhalt).                                      
-  -------------------------------------------------------------------------
+  Falsch oder      Aussage stimmt nicht oder steht im               0
+  erfunden         Protokoll, wurde aber nicht gesagt (Fehler,  
+                   erfundener Inhalt).                          
+  ------------------------------------------------------------------------
 
 Tragen Sie für jeden erfassten Inhalt die Punkte ein. Die Nummern
 entsprechen den Pflicht-Inhalten aus Schablone A. Bei nicht erfassten
@@ -44,61 +44,61 @@ Inhalten bleibt das Feld leer.
 
 Tabelle 2: Eintragebogen für die Punkte je Pflicht-Inhalt
 
-  -----------------------------------------------------------------------
-  Nr. des Pflicht-Inhalts    Manuell: Punkte (1 /  Automatisch: Punkte (1
-                                   0,5 / 0)              / 0,5 / 0)
-  ------------------------- ---------------------- ----------------------
-  1                                                
+  ----------------------------------------------------------------------
+  Nr. des Pflicht-Inhalts   Manuell: Punkte (1 /  Automatisch: Punkte (1
+                                  0,5 / 0)              / 0,5 / 0)
+  ------------------------ ---------------------- ----------------------
+  1                                               
 
-  2                                                
+  2                                               
 
-  3                                                
+  3                                               
 
-  4                                                
+  4                                               
 
-  5                                                
+  5                                               
 
-  6                                                
+  6                                               
 
-  7                                                
+  7                                               
 
-  8                                                
+  8                                               
 
-  9                                                
+  9                                               
 
-  10                                               
+  10                                              
 
-  11                                               
+  11                                              
 
-  12                                               
+  12                                              
 
-  13                                               
+  13                                              
 
-  14                                               
+  14                                              
 
-  15                                               
+  15                                              
 
-  16                                               
+  16                                              
 
-  17                                               
+  17                                              
 
-  18                                               
+  18                                              
 
-  19                                               
+  19                                              
 
-  20                                               
+  20                                              
 
-  21                                               
+  21                                              
 
-  22                                               
+  22                                              
 
-  23                                               
+  23                                              
 
-  Summe der Punkte                                 
+  Summe der Punkte                                
 
-  Anzahl der erfassten                             
-  Inhalte                                          
+  Anzahl der erfassten                            
+  Inhalte                                         
 
-  Genauigkeit in Prozent                           
-  -----------------------------------------------------------------------
+  Genauigkeit in Prozent                          
+  ----------------------------------------------------------------------
 ~~~~

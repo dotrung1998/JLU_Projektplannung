@@ -16,9 +16,9 @@ Termin (15.12.2026). Vorgaben: [[Portfolio-Vorgaben]].
 | 02 | 1.2 / Sitzung 2 | rekonstruierter Projektplan, bewusst vs. ergeben | `…Sitzung02.tex` | Inhalt da, **PDF fehlt** |
 | 03 | 2.1 / Sitzung 3 | zweiter Projektplan, drei Änderungen, Prinzipien | `…Sitzung03.pdf` | fertig |
 | 04 | 2.2 / Sitzung 4 | Forschungsfrage, vier Hypothesen, Rollen, Plan | `…Sitzung04.pdf` | fertig |
-| 05 | 3.1 / Sitzung 5 | Operationalisierung, Testgütekriterien, blinde Flecken | `…Sitzung05.tex` / `.pdf` | fertig, Abgabe in Stud.IP offen |
-| 06 | 3.2 / Sitzung 6 | Durchführung, Messwerte, IRR, Planvergleich | — | **offen**, Daten fehlen noch |
-| 07 | Sitzung 7 | Ergebnisdarstellung, statistische Kennwerte | — | Zettel folgt |
+| 05 | 3.1 / Sitzung 5 | Operationalisierung, Testgütekriterien, blinde Flecken | `…Sitzung05.tex` / `.pdf` | abgegeben 23.11. |
+| 06 | 3.2 / Sitzung 6 | Durchführung, Messwerte, IRR, Planvergleich | `…Sitzung06.tex` / `.pdf` | **gesetzt 29.11.**, 2 Seiten, Abgabe bis 01.12. |
+| 07 | 4.1 / Sitzung 7 | aggregierte Auswertung, Tests, Effektstärken | `…Sitzung07.tex` / `.pdf` | **gesetzt 29.11.**, 2 Seiten mit drei Boxplots, Abgabe bis 08.12. |
 | 08 | Sitzung 8 | IMRAD, Diskussion | — | Zettel folgt |
 | 09 | Sitzung 9 | KI-Tools I | — | Zettel folgt |
 | 10 | Sitzung 10 | KI-Tools II, Abschluss | — | Zettel folgt |
@@ -37,7 +37,11 @@ Bisherige Individualteile:
   geprüft, Vollständigkeit der Vorgaben kontrolliert.
 - **3.1:** Person C, erste unabhängige Bewertung beider Protokolle (Schablone A und B,
   `b1`), Prüfung der Messvorgaben gegen den Messplan und Gegenlesen des Entwurfs.
-- **3.2:** noch zu schreiben — Rolle bei Bewertung (voraussichtlich C) und Auswertung.
+- **3.2:** Person C, beide Protokolle mit Schablone A und B unabhängig bewertet, die vier
+  κ-Werte aus den Einzelurteilen berechnet und die N-Abweichung (21 gegen 23) offengelegt.
+- **4.1:** Werte der Gruppe 11 stammen aus meiner Bewertung als Person C; für diesen Zettel
+  die aggregierte Tabelle gegen N und Median geprüft, Testwahl und Vorzeichen der
+  Effektstärken kontrolliert.
 
 ## Nächste Schritte (konkret)
 

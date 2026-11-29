@@ -101,6 +101,14 @@ für alle Gruppen und wird in Sitzung 7 zusammengeführt ([[Messplan]]).
   `main` per Fetch und Fast-Forward, bevor gelesen wird; `daily.sh` und `daily_guard.sh`
   bestimmen die Wurzel jetzt über `git rev-parse --show-toplevel` ([[Entscheidungen]]).
 
+- 29.11.2026: Übungszettel 7 (`PDA_Uebungszettel_7_WiSe26-27.pdf`) ist eingelesen, es ist
+  **Übungszettel 4.1** („Was sagen unsere Ergebnisse und was nicht?“), Abgabe bis 08.12.
+  Dazu liegen die Gruppenzettel als DOCX vor: 3.2 in `06_Woche`, 4.1 in `07_Woche`.
+- 29.11.2026: Eigene Fassungen gesetzt, je zwei Seiten: `…Sitzung06` (3.2, Messwerte und
+  vier κ-Werte, N-Abweichung 21 gegen 23 offengelegt) und `…Sitzung07` (4.1, aggregierte
+  Tabelle, drei Boxplots, drei Tests mit p-Wert und Cohen's d). Offen sind die Abgaben in
+  Stud.IP und die C/D-Zuordnung bei der manuellen Bedingung ([[Offene Entscheidungen]]).
+
 ## Landkarte
 
 | Notiz | Inhalt |

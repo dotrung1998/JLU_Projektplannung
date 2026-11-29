@@ -1,12 +1,12 @@
 ---
 titel: "Messplan-Messvorgaben Gruppenprojekt PDA WiSe26-27"
-quelle: "00_Materialien/Planungsdokumente_für_Gruppenarbeit/Messplan-Messvorgaben_Gruppenprojekt_PDA_WiSe26-27.pdf"
-stand: 2026-11-22
+quelle: "00_Materialien/Planungsdokumente_für_Gruppenarbeit/Messplan-Messvorgaben_Gruppenprojekt_PDA_WiSe26-27.pdf"
+stand: 2026-11-13
 hash: ee5b287d59eb
 automatisch: true
 ---
 
-> Automatisch eingelesen aus `00_Materialien/Planungsdokumente_für_Gruppenarbeit/Messplan-Messvorgaben_Gruppenprojekt_PDA_WiSe26-27.pdf` am 2026-11-22. Nicht bearbeiten —
+> Automatisch eingelesen aus `00_Materialien/Planungsdokumente_für_Gruppenarbeit/Messplan-Messvorgaben_Gruppenprojekt_PDA_WiSe26-27.pdf` am 2026-11-29. Nicht bearbeiten —
 > inhaltliche Arbeit gehört in die handgeschriebenen Notizen.
 
 # Messplan-Messvorgaben Gruppenprojekt PDA WiSe26-27 (Quelle)

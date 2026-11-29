@@ -628,3 +628,60 @@ ohne `--ff-only` (erzeugt bei auseinandergelaufenen Ständen einen Merge-Commit,
 geschrieben hat); automatisches Stashen unfertiger Änderungen (versteckt Arbeit und
 überschreibt sie beim nächsten Schritt); Wurzel weiter über `../..` (bricht, sobald das
 Skript in `tools/` oder tiefer liegt).
+
+## 2026-11-29 — Eigene Fassungen von 3.2 und 4.1 als `.tex` und `.pdf`
+
+**Entscheidung.** Zu beiden neuen Gruppenzetteln entsteht eine eigene Fassung im
+Portfolioformat: `PDA_Do_Trung_WS26-27_Sitzung06` (Übungszettel 3.2) und
+`…_Sitzung07` (Übungszettel 4.1), jeweils `.tex` und `.pdf` im Wochenordner. Inhaltlich
+folgen die Fassungen dem Gruppenergebnis, Frage 5 schreibt jeweils die eigene Rolle als
+Person C.
+
+**Grund.** Der Gruppenentwurf enthält keinen individuellen Abschnitt, das ist bei beiden
+Zetteln Pflicht (Blatt 6 und 7). Außerdem braucht jede Portfolioseite eine PDF im
+einheitlichen Stil ([[Portfolio-Vorgaben]], [[Portfolio Trung]]).
+
+**Verworfen.** Das DOCX des Gruppenentwurfs als Abgabe einreichen (kein Individualteil,
+keine Portfolioseite); den Entwurf nur verlinken (dann fehlt die Abgabe).
+
+## 2026-11-29 — PDF lokal über eine Build-Kopie mit `fontspec`
+
+**Entscheidung.** Die Abgabe-`.tex` bleibt ohne `fontspec` und damit für pdfLaTeX auf
+texpage.com gedacht. Die PDF wird lokal aus einer Kopie gebaut, in der `inputenc` und `T1`
+durch `fontspec` mit `lmroman10-regular.otf` ersetzt sind. Die Kopie wird nicht abgelegt.
+
+**Grund.** `tectonic` ist XeTeX. Mit `T1` und `inputenc` setzt es ß als „SS“, im ersten
+Lauf waren das 0 statt 8 ß im Textlayer und Wörter wie „lieSS“ und „MessgröSSe“. Mit der
+OTF-Datei stimmen ß, Anführungszeichen und Mathe, das Seitenbild bleibt Computer Modern.
+
+**Verworfen.** Das T1-PDF als Abgabe (falsche Buchstaben im Textlayer); `fontspec` in der
+Abgabedatei (verbietet die Portfolio-Konvention); ein vollständiges TeX mit pdfLaTeX
+installieren (für zwei Seiten zu viel Eingriff in den Rechner).
+
+## 2026-11-29 — Zuordnung der beiden Bewertungen in 3.2
+
+**Entscheidung.** In der eigenen 3.2 stehen die Werte nach den Schablonen: Person C
+78,3 % bzw. 87,0 % Vollständigkeit und 91,7 % bzw. 97,5 % Genauigkeit, Person D 60,9 %,
+87,0 %, 53,6 % und 95,2 %. Die Zuordnung steht im Fließtext von Frage 2 („Person C“ und „Person D“), nicht als
+Fußnote, und die offene Rückfrage dazu in [[Offene Entscheidungen]] Punkt 7.
+
+**Grund.** Der Gruppenentwurf führt bei der manuellen Bedingung die Spalten C und D
+vertauscht. Belegen lässt sich die richtige Zuordnung über die Zahl der erfassten Inhalte:
+C erfasst 18 bzw. 20, D 14 bzw. 20, und die Rechenwege im Entwurf (14/23 = 60,9 %,
+16,5/18 = 91,7 %) gehören damit zu C.
+
+**Verworfen.** Die Spalten des Entwurfs unverändert übernehmen (überträgt den Fehler in die
+eigene Abgabe); die Werte ohne Personenzuordnung berichten (die Rolle als C wird dadurch
+nicht nachvollziehbar). κ bleibt in beiden Fällen unverändert.
+
+## 2026-11-29 — Frist für 4.1 in `fristen.json`
+
+**Entscheidung.** Neuer Eintrag `UEZ41` mit Datum 2026-12-08 für die Abgabe von
+Übungszettel 4.1 im Ordner `07_Woche`.
+
+**Grund.** `ingest.py` meldete „Abgabe ohne bekannte Frist: Sitzung 07“, weil der Ordner
+neu ist und die Fristenliste nur die Sitzungstage kannte. Das Abgabedatum steht auf Blatt 7
+(„Abgabe bis: 08.12.2026“).
+
+**Verworfen.** Kein Eintrag und die Frist nur in `Status.md` führen (der Statusblock und
+der Discord-Bericht würden den Termin nicht zeigen).
