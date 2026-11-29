@@ -685,3 +685,26 @@ neu ist und die Fristenliste nur die Sitzungstage kannte. Das Abgabedatum steht 
 
 **Verworfen.** Kein Eintrag und die Frist nur in `Status.md` führen (der Statusblock und
 der Discord-Bericht würden den Termin nicht zeigen).
+
+## 2026-11-29 — Rebase vor dem Push der beiden eigenen Fassungen
+
+**Entscheidung.** Vor dem Push wurden die beiden lokalen Commits auf `origin/main`
+(Stand `ac8309d`, Tagesläufe 26.–28.11.) rebasiert und die Konflikte in den automatisch
+erzeugten Dateien nach Laufdatum entschieden: `Status.md`, `Board.md`,
+`Abgaben (auto).md` und `abdeckung.json` übernehmen den Stand 2026-11-29, `board.log`
+führt beide Seiten chronologisch zusammen (26.–29.11.). Der Push lief als
+`ac8309d..15f1043`. Durch das Rebase haben die beiden Commits neue Kennungen:
+`417b6f6` (Entwurfsfassungen) ist jetzt `15f1043`, `6616445` (eigene Fassungen 3.2 und
+4.1) ist jetzt `3031784`. Inhalt der Dateien unverändert.
+
+**Grund.** Der direkte Push wurde abgelehnt, weil der Remote drei Commits voraus war
+(`a521584..ac8309d`). `sync_pull.sh` spult nur per Fast-Forward vor und kann lokale
+Commits nicht einordnen. Die Tageslauf-Daten vom 26.–28.11. sind neuer als der eigene
+Stand und enthalten die fortgeschriebenen Überfälligkeitstage; `board.log` ist ein
+Protokoll und darf keine Zeile verlieren.
+
+**Verworfen.** Merge-Commit statt Rebase (hätte beide Kennungen erhalten, passt aber
+nicht zum Fast-Forward-Ablauf von `sync_pull.sh`); `git push --force` (hätte die drei
+Tagesläufe auf dem Remote überschrieben); die Konflikte in den Auto-Dateien von Hand
+zusammenmischen (die Dateien werden bei jedem Lauf neu erzeugt, die Handarbeit wäre beim
+nächsten `board_sync.py` wieder weg).

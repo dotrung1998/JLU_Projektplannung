@@ -23,6 +23,13 @@
     "detail": "eigene PDF PDA_Do_Trung_WS26-27_Sitzung05.pdf, inkl. individuellem Abschnitt"
   },
   {
+    "id": "BESPRECHUNG",
+    "datum": "2026-11-29T19:00",
+    "titel": "Besprechung Gruppe 11 zum Stand von 3.2 und 4.1",
+    "wer": "team",
+    "detail": "Themen: C/D-Zuordnung, gekürzte Entwurfsfassungen, Abgabe 01.12. und 08.12."
+  },
+  {
     "id": "UEZ32",
     "datum": "2026-12-01",
     "titel": "Abgabe Übungszettel 3.2 (Ordner 06) und vier IRR-Werte",

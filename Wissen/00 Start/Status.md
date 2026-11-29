@@ -15,6 +15,7 @@ stand: 2026-11-23
 | So 22.11.2026, 20:00 | Review 3.1 + Änderungen; Abgabe am Abend | ☐ |
 | Mo 23.11.2026, 12:00 | Rohdaten-Zeile Gruppe 11 im Conceptboard | ☐ |
 | Di 24.11.2026 | Abgabe Übungszettel 3.1 (Ordner `05_Woche`) + Sitzung 7 | ☑ 23.11. hochgeladen |
+| So 29.11.2026, 19:00 | Besprechung Gruppe 11: Stand von 3.2 und 4.1, C/D-Zuordnung | ☐ |
 | Di 01.12.2026 | Abgabe Übungszettel 3.2 (Ordner `06_Woche`) + vier IRR-Werte | ☐ |
 | Fr 04.12.2026, 10–12 | Sitzung 8, digital (verschoben vom 01.12.) | ☐ |
 | Di 08.12.2026 | Abgabe Übungszettel 4.1 (Ordner `07_Woche`) | ☐ |
@@ -36,16 +37,25 @@ Dokumente. Letzter Termin ist der 15.12.2026; die Frist vorher beim Dozenten erf
 | 2026-11-22, 10:00 | Gruppenmeeting Gruppe 11 (Datenerhebung) | erledigt 22.11.2026 | team |
 | 2026-11-23, 12:00 | Rohdaten-Zeile Gruppe 11 im Conceptboard | **überfällig seit 6 T.** | team |
 | 2026-11-24 | Abgabe Übungszettel 3.1 (Ordner 05) | erledigt 23.11.2026 | person |
+| 2026-11-29, 19:00 | Besprechung Gruppe 11 zum Stand von 3.2 und 4.1 | **heute** | team |
 | 2026-12-01 | Abgabe Übungszettel 3.2 (Ordner 06) und vier IRR-Werte | in 2 Tagen | person |
 | 2026-12-04, 10:00 | Sitzung 8: IMRAD und Diskussion, digital | in 5 Tagen | — |
 | 2026-12-08 | Abgabe Übungszettel 4.1 (Ordner 07) | in 9 Tagen | person |
 | 2026-12-08 | Sitzung 9: KI-Tools im akademischen Arbeiten I | in 9 Tagen | — |
 | 2026-12-15 | Gesamtportfolio in Stud.IP abgeben | in 16 Tagen | person |
 
-Board: 11 von 20 Karten erledigt. Details in [[Board]], Quellenstand in [[Abgaben (auto)]].
+Board: 11 von 21 Karten erledigt. Details in [[Board]], Quellenstand in [[Abgaben (auto)]].
 <!-- AUTO:END -->
 
 ## Nächste Aktion
+
+**Stand 29.11.:** Gekürzte Entwurfsfassungen liegen in
+`Lecture_07-…/Entwurf/` (`PDA_Do_Trung_WS26-27_Sitzung06` für 3.2 und `…_Sitzung07` für
+4.1, je eine Seite, alle Zahlen, Tabellen und Abbildungen unverändert); die zweiseitigen
+Originale in `06_Woche` und `07_Woche` stehen weiter daneben. Der Entwurfs-Commit
+`417b6f6` ist nach dem Rebase als `15f1043` gepusht. **Heute 19:00 Besprechung** mit der
+Gruppe: Stand beider Zettel, C/D-Zuordnung ([[Offene Entscheidungen]], Punkt 7), Wahl
+zwischen zweiseitiger Fassung und Entwurf.
 
 **Stand 29.11., 13:30:** Der Gruppenentwurf zu **3.2** (`06_Woche`, DOCX vom 29.11.) und der
 Entwurf zu **4.1** (`07_Woche`, DOCX vom 29.11.) sind eingelesen, dazu liegt
