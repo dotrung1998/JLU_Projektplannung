@@ -2,7 +2,7 @@
 titel: "Abgabe Sitzung 06"
 quelle: "Lecture/06_Woche-Portfolioabgabe"
 stand: 2026-11-30
-hash: 162e682e3083
+hash: 6e500beffd7c
 automatisch: true
 ---
 
@@ -18,7 +18,7 @@ automatisch: true
 | Datei | Größe | Typ | Herkunft |
 |---|---|---|---|
 | `IRR_Kappa_Notiz_3.2.md` | 5 KB | MD | Fremddatei |
-| `PDA_Do_Trung_WS26-27_Sitzung06.pdf` | 210 KB | PDF | eigene Datei |
+| `PDA_Do_Trung_WS26-27_Sitzung06.pdf` | 211 KB | PDF | eigene Datei |
 | `PDA_Do_Trung_WS26-27_Sitzung06.tex` | 8 KB | TEX | eigene Datei |
 | `PDA_Stanzel_Sebastian_WS26-27_Sitzung06.docx` | 32 KB | DOCX | Fremddatei |
 | `Projektplanung Data Analytics.docx` | 10 KB | DOCX | Fremddatei |
@@ -138,10 +138,10 @@ Projektplanung Data Analytics
 Teil A – Durchführung, Datenerhebung und Analyse
 Frage 1: Ablauf und Zeitaufwand beider Protokollformen
 Das Gruppenmeeting der Gruppe 11 fand am 22.11.2026 statt und dauerte 41 Minuten, es nahmen sechs Personen teil.
-Die manuelle Fassung entstand während des Gesprächs, Person A schrieb live mit und arbeitete das Protokoll danach aus.
-Die KI-gestützte Fassung entstand in drei Schritten, Person B richtete die Aufnahme mit Otter.ai ein, ließ das Transkript
-von Gemini auswerten und arbeitete die erzeugte Fassung nach. Die Nachbearbeitung zählt in beiden Bedingungen zum
-Zeitaufwand.
+Die manuelle Fassung entstand während des Gesprächs, Person A schrieb live mit und arbeitete das Protokoll danach
+aus. Die KI-gestützte Fassung entstand in drei Schritten, Person B richtete die Aufnahme mit Otter.ai (Pro Lite) ein,
+ließ das Transkript von Gemini auswerten und arbeitete die erzeugte Fassung nach. Die Nachbearbeitung zählt in beiden
+Bedingungen zum Zeitaufwand.
 
                                        Bedingung       Abschnitt               Dauer (min)
                                        Manuell         Mitschrift                        35
@@ -201,7 +201,7 @@ Beispielinhalten gemeinsam geschärft, ohne die Unabhängigkeit der Urteile aufz
 vorab für alle Beteiligten gleich festgelegt.
 Frage 4: Projektplan aus 2.2 und tatsächlicher Verlauf
 Der Plan stimmte in der Abfolge mit dem Verlauf überein. Meeting, Protokolle, Bewertung und Rohdaten folgten den vor-
-gesehenen Schritten. Abweichend war die Auflösung der Zeitplanung, weil der Plan aus 2.2 die Arbeit in W
+gesehenen Schritten. Abweichend war die Auflösung der Zeitplanung, weil der Plan aus 2.2 die
 … (gekürzt)
 ~~~~
 ### PDA_Do_Trung_WS26-27_Sitzung06.tex
@@ -258,7 +258,7 @@ gesehenen Schritten. Abweichend war die Auflösung der Zeitplanung, weil der Pla
 
 \textbf{Frage 1: Ablauf und Zeitaufwand beider Protokollformen}
 
-Das Gruppenmeeting der Gruppe 11 fand am 22.11.2026 statt und dauerte 41 Minuten, es nahmen sechs Personen teil. Die manuelle Fassung entstand während des Gesprächs, Person A schrieb live mit und arbeitete das Protokoll danach aus. Die KI-gestützte Fassung entstand in drei Schritten, Person B richtete die Aufnahme mit Otter.ai ein, ließ das Transkript von Gemini auswerten und arbeitete die erzeugte Fassung nach. Die Nachbearbeitung zählt in beiden Bedingungen zum Zeitaufwand.
+Das Gruppenmeeting der Gruppe 11 fand am 22.11.2026 statt und dauerte 41 Minuten, es nahmen sechs Personen teil. Die manuelle Fassung entstand während des Gesprächs, Person A schrieb live mit und arbeitete das Protokoll danach aus. Die KI-gestützte Fassung entstand in drei Schritten, Person B richtete die Aufnahme mit Otter.ai (Pro Lite) ein, ließ das Transkript von Gemini auswerten und arbeitete die erzeugte Fassung nach. Die Nachbearbeitung zählt in beiden Bedingungen zum Zeitaufwand.
 
 \begin{table}[h]
 \centering\small
@@ -316,7 +316,7 @@ Die Inter-Rater-Reliabilität wurde auf der Ebene der Einzelurteile berechnet, n
 \begin{itemize}
 \item \emph{Fehlender Inhalt.} Die Mitschrift band Person A so stark, dass er seine Bachelorarbeit nicht vorstellte. Die Items 22 und 23 des Messplans kommen damit in keinem der beiden Protokolle vor. Das folgt aus dem Design und ist keine Panne, begrenzt aber die Vollständigkeit beider Fassungen strukturell.
 \item \emph{Grundgesamtheit der Vollständigkeit.} Eine der beiden bewertenden Personen ließ die Items 22 und 23 leer und rechnete mit $N = 21$, also 66,6\,\% manuell und 95,2\,\% automatisch, $\kappa = 0,00$. Der Messplan verlangt $N = 23$, weil ein nicht besprochener Inhalt in beiden Protokollen als nicht erfasst gilt. Auf der gemeinsamen Basis liegt die Vollständigkeit bei 65,2\,\% manuell und 86,9\,\% automatisch, $\kappa$ steigt von 0,00 auf 0,21. Beide Zahlen werden berichtet.
-\item \emph{Bewertung ohne Kalibrierung.} In 3.1 war die Unabhängigkeit der beiden
+\item \emph{Bewertung ohne Kalibrierung.} In 3.1 war die Unabhängigkeit
 … (gekürzt)
 ~~~~
 ### PDA_Stanzel_Sebastian_WS26-27_Sitzung06.docx
