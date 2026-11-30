@@ -5,7 +5,7 @@ stand: 2026-11-30
 
 # Neu seit letztem Lauf
 
-Lauf: 2026-11-30 01:30
+Lauf: 2026-11-30 02:12
 
 ## Neu (0)
 
@@ -13,7 +13,7 @@ _nichts_
 
 ## Geändert (1)
 
-- `Lecture/06_Woche-Portfolioabgabe`
+- `Lecture/07_Woche-Portfolioabgabe`
 
 ## Unverändert: 29 Quellen
 

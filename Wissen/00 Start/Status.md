@@ -88,6 +88,15 @@ und automatisch **86,9**, Genauigkeit **C 53,6 / D 91,7** und automatisch **95,2
 wie im docx, die Abweichung zur Rohdatenzeile im Text benannt, Umbruch an der
 Absatzgrenze, **zwei Seiten**. Die einseitige `Entwurf/`-Fassung trägt dieselben Werte.
 
+**Stand 30.11., 02:15:** Die vier Commits `062a8bc`, `255c958`, `bee229b`, `1b8a1ac` sind auf
+`main` gepusht (`ff2502e..1b8a1ac`). **4.1 gegen die neue 3.2 geprüft:** die Aggregatwerte
+sind Mittel je Gruppe (85,74 / 91,05 / 89,36 / 95,35 und 84:23 / 51:56), sie hängen nicht
+davon ab, welche Spalte als `b1` oder `b2` gilt, und stimmen mit der Rohdatentabelle.
+Einzige Korrektur: Frage 5 sagt nicht mehr, die Zeile der Gruppe 11 beruhe auf den eigenen
+Bewertungen, sondern nennt die Schablonen A und B als Grundlage. PDFs neu gebaut, 4.1
+**zwei Seiten**, `Entwurf/` **eine Seite**. Offen bleibt die 25/30-Frage der Rohdatenzeile
+([[Offene Entscheidungen]], Punkt 9).
+
 **Stand 22.11., 12:05:** Das Meeting ist gelaufen (**10:14–10:55**, **n = 6**, N = 23).
 Beide Protokolle liegen vor: [[Aufnahme Auto Tianshu]] und [[Manuelles Protokoll 22-11]];
 Werkzeug **Otter.ai Pro Lite + Google Gemini Neon High** (kommerziell, 30 + 10 + 20 Min.).

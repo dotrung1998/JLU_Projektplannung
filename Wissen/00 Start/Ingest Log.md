@@ -6,6 +6,7 @@ titel: Ingest Log
 
 | Zeitpunkt | Aktion | Quelle | Ziel |
 |---|---|---|---|
+| 2026-11-30 02:12 | geändert | `Lecture/07_Woche-Portfolioabgabe` | `40 Portfolio/Abgaben/Sitzung 07 (Quelle).md` |
 | 2026-11-30 02:02 | geändert | `Lecture/06_Woche-Portfolioabgabe` | `40 Portfolio/Abgaben/Sitzung 06 (Quelle).md` |
 | 2026-11-30 01:56 | geändert | `Lecture/06_Woche-Portfolioabgabe` | `40 Portfolio/Abgaben/Sitzung 06 (Quelle).md` |
 | 2026-11-30 01:55 | geändert | `Lecture/06_Woche-Portfolioabgabe` | `40 Portfolio/Abgaben/Sitzung 06 (Quelle).md` |
