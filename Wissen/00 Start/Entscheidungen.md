@@ -718,6 +718,28 @@ dort nur die Mittelwerte über alle Gruppen eingehen.
 **Verworfen.** Die 25 Minuten unkommentiert übernehmen (Widerspruch zum eigenen Protokoll);
 die Zeile selbst auf 30 korrigieren (das ist eine Gruppenentscheidung, nicht die eigene).
 
+## 2026-11-30 — Zahlen und Spaltenzuordnung der 3.2 folgen dem docx
+
+**Entscheidung.** Die eigene 3.2 übernimmt die Werte aus Sebastians Endfassung:
+Vollständigkeit manuell **60,9 bei C** und **78,3 bei D**, automatisch **86,9** bei beiden,
+Genauigkeit manuell **53,6 bei C** und **91,7 bei D**, automatisch **95,2 bei C** und
+**97,5 bei D**. Einrichtung 30 Minuten und Summe 60 Minuten standen bereits so in der
+Abgabe. Ohne Kommentar im Text, also ohne Hinweis auf die abweichende Zuordnung.
+
+**Grund.** Wunsch der Person: Die eigene Fassung soll mit der Gruppenfassung übereinstimmen;
+das docx ist die jüngere Unterlage (30.11.), und die Rohdatenzeile führt in `b1` die Zahlen
+der zweiten bewertenden Person, was zur Spaltenfolge des docx passt.
+
+**Bewusst in Kauf genommen.** Die Schablonen A und B von C belegen 18 von 23 erfassten
+Inhalten (78,3 %) und 91,7 % Genauigkeit, die [[IRR_Kappa_Notiz_3.2|IRR-Notiz]] rechnet
+damit. Mit der übernommenen Zuordnung steht in der Abgabe für C der Wert der anderen
+Person. κ, $P_o$ und N bleiben unverändert, weil sie aus den Einzelurteilen beider
+Schablonen stammen. Damit die Zahlen in sich stimmig bleiben, nennt der Punkt zur
+Bezugsgröße keine Person mehr („eine der beiden bewertenden Personen“).
+
+**Verworfen.** Bei der Zuordnung der Schablonen bleiben (widerspricht der Gruppenfassung,
+war der Stand bis 30.11.); die Vertauschung im Text offenlegen (vom Wunsch ausgeschlossen).
+
 ## 2026-11-30 — Keine Spaltenbezeichnung `b1`/`b2` in der eigenen 3.2
 
 **Entscheidung.** Der individuelle Abschnitt sagt nur, dass die eigenen Urteile unabhängig

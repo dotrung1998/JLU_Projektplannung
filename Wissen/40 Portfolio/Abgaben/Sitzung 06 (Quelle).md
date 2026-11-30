@@ -2,7 +2,7 @@
 titel: "Abgabe Sitzung 06"
 quelle: "Lecture/06_Woche-Portfolioabgabe"
 stand: 2026-11-30
-hash: 877d4887cbcf
+hash: 162e682e3083
 automatisch: true
 ---
 
@@ -18,7 +18,7 @@ automatisch: true
 | Datei | Größe | Typ | Herkunft |
 |---|---|---|---|
 | `IRR_Kappa_Notiz_3.2.md` | 5 KB | MD | Fremddatei |
-| `PDA_Do_Trung_WS26-27_Sitzung06.pdf` | 211 KB | PDF | eigene Datei |
+| `PDA_Do_Trung_WS26-27_Sitzung06.pdf` | 210 KB | PDF | eigene Datei |
 | `PDA_Do_Trung_WS26-27_Sitzung06.tex` | 8 KB | TEX | eigene Datei |
 | `PDA_Stanzel_Sebastian_WS26-27_Sitzung06.docx` | 32 KB | DOCX | Fremddatei |
 | `Projektplanung Data Analytics.docx` | 10 KB | DOCX | Fremddatei |
@@ -168,10 +168,10 @@ Beide Protokolle wurden von Person C und Person D unabhängig mit Schablone A (V
 (Genauigkeit) bewertet, ohne Abgleich untereinander. Die Zuordnung der Inhalte folgt dem Messplan mit N = 23.
 
                  Messgröße               Bedingung      Person C    Person D   Spanne         Po   N        κ
-                 Vollständigkeit (%)     manuell             78,3       60,9      17,4    65,2 %   23    0,21
-                 Vollständigkeit (%)     automatisch         87,0       87,0       0,0   100,0 %   23    1,00
-                 Genauigkeit (%)         manuell             91,7       53,6      38,1    58,3 %   12    0,06
-                 Genauigkeit (%)         automatisch         97,5       95,2       2,3    92,5 %   20   −0, 07
+                 Vollständigkeit (%)     manuell             60,9       78,3      17,4    65,2 %   23    0,21
+                 Vollständigkeit (%)     automatisch         86,9       86,9       0,0   100,0 %   23    1,00
+                 Genauigkeit (%)         manuell             53,6       91,7      38,1    58,3 %   12    0,06
+                 Genauigkeit (%)         automatisch         95,2       97,5       2,3    92,5 %   20   −0, 07
 
 Die Inter-Rater-Reliabilität wurde auf der Ebene der Einzelurteile berechnet, nicht aus den Prozentwerten. Prozentwerte
 sind Randverteilungen und sagen nichts darüber, ob beide Personen dieselben Inhalte markiert haben. Für die Vollstän-
@@ -188,10 +188,10 @@ Frage 3: Abweichungen vom Messplan und vom Vorgehen aus Übungszettel 3.1
 • Fehlender Inhalt. Die Mitschrift band Person A so stark, dass er seine Bachelorarbeit nicht vorstellte. Die Items 22 und
   23 des Messplans kommen damit in keinem der beiden Protokolle vor. Das folgt aus dem Design und ist keine Panne,
   begrenzt aber die Vollständigkeit beider Fassungen strukturell.
-• Grundgesamtheit der Vollständigkeit. Person D ließ die Items 22 und 23 leer und rechnete mit N = 21, also 66,6 %
-  manuell und 95,2 % automatisch, κ = 0, 00. Der Messplan verlangt N = 23, weil ein nicht besprochener Inhalt in beiden
-  Protokollen als nicht erfasst gilt. Auf der gemeinsamen Basis liegt die Vollständigkeit bei 65,2 % manuell und 87,0 %
-  automatisch, κ steigt von 0,00 auf 0,21. Beide Zahlen werden berichtet.
+• Grundgesamtheit der Vollständigkeit. Eine der beiden bewertenden Personen ließ die Items 22 und 23 leer und rechnete
+  mit N = 21, also 66,6 % manuell und 95,2 % automatisch, κ = 0, 00. Der Messplan verlangt N = 23, weil ein nicht
+  besprochener Inhalt in beiden Protokollen als nicht erfasst gilt. Auf der gemeinsamen Basis liegt die Vollständigkeit bei
+  65,2 % manuell und 86,9 % automatisch, κ steigt von 0,00 auf 0,21. Beide Zahlen werden berichtet.
 • Bewertung ohne Kalibrierung. In 3.1 war die Unabhängigkeit der beiden Bewertungen festgelegt, eine gemeinsame
   Kalibrierung am Beispiel nicht. Die Folge zeigt die manuelle Bedingung mit κ = 0, 21 für die Vollständigkeit und 0,06
   für die Genauigkeit.
@@ -201,8 +201,7 @@ Beispielinhalten gemeinsam geschärft, ohne die Unabhängigkeit der Urteile aufz
 vorab für alle Beteiligten gleich festgelegt.
 Frage 4: Projektplan aus 2.2 und tatsächlicher Verlauf
 Der Plan stimmte in der Abfolge mit dem Verlauf überein. Meeting, Protokolle, Bewertung und Rohdaten folgten den vor-
-gesehenen Schritten. Abweichend war die Auflösung der Zeitplanung, weil der Plan aus 2.2 die Arbeit in Wochen zuordnete,
-die Fristen
+gesehenen Schritten. Abweichend war die Auflösung der Zeitplanung, weil der Plan aus 2.2 die Arbeit in W
 … (gekürzt)
 ~~~~
 ### PDA_Do_Trung_WS26-27_Sitzung06.tex
@@ -295,10 +294,10 @@ Beide Protokolle wurden von Person C und Person D unabhängig mit Schablone A (V
 \toprule
 Messgröße & Bedingung & Person C & Person D & Spanne & $P_o$ & $N$ & $\kappa$ \\
 \midrule
-Vollständigkeit (\%) & manuell & 78,3 & 60,9 & 17,4 & 65,2\,\% & 23 & 0,21 \\
-Vollständigkeit (\%) & automatisch & 87,0 & 87,0 & 0,0 & 100,0\,\% & 23 & 1,00 \\
-Genauigkeit (\%) & manuell & 91,7 & 53,6 & 38,1 & 58,3\,\% & 12 & 0,06 \\
-Genauigkeit (\%) & automatisch & 97,5 & 95,2 & 2,3 & 92,5\,\% & 20 & $-0,07$ \\
+Vollständigkeit (\%) & manuell & 60,9 & 78,3 & 17,4 & 65,2\,\% & 23 & 0,21 \\
+Vollständigkeit (\%) & automatisch & 86,9 & 86,9 & 0,0 & 100,0\,\% & 23 & 1,00 \\
+Genauigkeit (\%) & manuell & 53,6 & 91,7 & 38,1 & 58,3\,\% & 12 & 0,06 \\
+Genauigkeit (\%) & automatisch & 95,2 & 97,5 & 2,3 & 92,5\,\% & 20 & $-0,07$ \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -316,8 +315,8 @@ Die Inter-Rater-Reliabilität wurde auf der Ebene der Einzelurteile berechnet, n
 
 \begin{itemize}
 \item \emph{Fehlender Inhalt.} Die Mitschrift band Person A so stark, dass er seine Bachelorarbeit nicht vorstellte. Die Items 22 und 23 des Messplans kommen damit in keinem der beiden Protokolle vor. Das folgt aus dem Design und ist keine Panne, begrenzt aber die Vollständigkeit beider Fassungen strukturell.
-\item \emph{Grundgesamtheit der Vollständigkeit.} Person D ließ die Items 22 und 23 leer und rechnete mit $N = 21$, also 66,6\,\% manuell und 95,2\,\% automatisch, $\kappa = 0,00$. Der Messplan verlangt $N = 23$, weil ein nicht besprochener Inhalt in beiden Protokollen als nicht erfasst gilt. Auf der gemeinsamen Basis liegt die Vollständigkeit bei 65,2\,\% manuell und 87,0\,\% automatisch, $\kappa$ steigt von 0,00 auf 0,21. Beide Zahlen werden berichtet.
-\item \emph{Bewertung ohne Kalibrierung.} In 3.1 war die Unabhängigkeit der beiden Bewertungen festgelegt, ein
+\item \emph{Grundgesamtheit der Vollständigkeit.} Eine der beiden bewertenden Personen ließ die Items 22 und 23 leer und rechnete mit $N = 21$, also 66,6\,\% manuell und 95,2\,\% automatisch, $\kappa = 0,00$. Der Messplan verlangt $N = 23$, weil ein nicht besprochener Inhalt in beiden Protokollen als nicht erfasst gilt. Auf der gemeinsamen Basis liegt die Vollständigkeit bei 65,2\,\% manuell und 86,9\,\% automatisch, $\kappa$ steigt von 0,00 auf 0,21. Beide Zahlen werden berichtet.
+\item \emph{Bewertung ohne Kalibrierung.} In 3.1 war die Unabhängigkeit der beiden
 … (gekürzt)
 ~~~~
 ### PDA_Stanzel_Sebastian_WS26-27_Sitzung06.docx

@@ -86,8 +86,14 @@ Einzelurteilen beider Personen berechnet sind.
 Conceptboard nicht dauerhaft anders steht.
 
 **Stand 30.11.2026:** Die Endfassung von Sebastian (`PDA_Stanzel_Sebastian_WS26-27_Sitzung06.docx`,
-30.11.) führt C und D bei Vollständigkeit und Genauigkeit weiterhin vertauscht, auch bei den
-automatischen Werten. Die eigenen Zahlen stammen aus den Schablonen und bleiben unverändert.
+30.11.) führt C und D bei Vollständigkeit und Genauigkeit vertauscht, auch bei den
+automatischen Werten. Diese Zuordnung ist **auf Wunsch in die eigene 3.2 übernommen**
+(C 60,9 / 78,3 und 53,6 / 91,7, automatisch 86,9 und 95,2 / 97,5), obwohl die Schablonen
+für C 18/23 = 78,3 % und 91,7 % belegen ([[Entscheidungen]], 30.11.). Der Punkt zur
+Bezugsgröße nennt deshalb keine Person mehr.
+
+**Empfehlung (30.11.).** Die Zuordnung trotzdem einmal mit D und der Gruppe klären. Solange
+niemand widerspricht, bleibt die Abgabe bei der Gruppenfassung.
 
 **Blockiert:** nichts. Die Abgabe 3.2 bis 01.12. ist davon unabhängig.
 

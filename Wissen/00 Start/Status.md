@@ -44,7 +44,7 @@ Dokumente. Letzter Termin ist der 15.12.2026; die Frist vorher beim Dozenten erf
 | 2026-12-08 | Sitzung 9: KI-Tools im akademischen Arbeiten I | in 8 Tagen | — |
 | 2026-12-15 | Gesamtportfolio in Stud.IP abgeben | in 15 Tagen | person |
 
-Board: 11 von 21 Karten erledigt. Details in [[Board]], Quellenstand in [[Abgaben (auto)]].
+Board: 12 von 21 Karten erledigt. Details in [[Board]], Quellenstand in [[Abgaben (auto)]].
 <!-- AUTO:END -->
 
 ## Nächste Aktion
@@ -81,10 +81,12 @@ Sebastians **Endfassung zu 3.2** (`06_Woche/PDA_Stanzel_Sebastian_WS26-27_Sitzun
 **60 Min** automatisch statt 55; neu die Schwierigkeit, dass die Aufnahme Eigennamen und
 seltene Begriffe nur unzureichend erkennt; neu die Begründung, warum die Items 22 und 23
 fehlen (Person A stellte wegen der Mitschrift seine Bachelorarbeit nicht vor). Seine
-Tabelle führt C und D weiterhin vertauscht ([[Offene Entscheidungen]], Punkt 7). Die eigene
-3.2 ist daraufhin überarbeitet: **eine** Tabelle statt zwei, 30 und 60 statt 25 und 55,
-die Abweichung zur Rohdatenzeile im Text benannt, Umbruch an der Absatzgrenze, **zwei
-Seiten**. Die einseitige `Entwurf/`-Fassung trägt dieselbe Korrektur.
+Tabelle ordnet C und D anders zu als die Schablonen ([[Offene Entscheidungen]], Punkt 7);
+diese Zuordnung ist auf Wunsch übernommen. Die eigene 3.2 ist daraufhin überarbeitet:
+**eine** Tabelle statt zwei, 30 und 60 statt 25 und 55, Vollständigkeit **C 60,9 / D 78,3**
+und automatisch **86,9**, Genauigkeit **C 53,6 / D 91,7** und automatisch **95,2 / 97,5**
+wie im docx, die Abweichung zur Rohdatenzeile im Text benannt, Umbruch an der
+Absatzgrenze, **zwei Seiten**. Die einseitige `Entwurf/`-Fassung trägt dieselben Werte.
 
 **Stand 22.11., 12:05:** Das Meeting ist gelaufen (**10:14–10:55**, **n = 6**, N = 23).
 Beide Protokolle liegen vor: [[Aufnahme Auto Tianshu]] und [[Manuelles Protokoll 22-11]];
