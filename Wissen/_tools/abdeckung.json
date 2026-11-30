@@ -1,5 +1,5 @@
 {
-  "stand": "2026-11-29 13:21",
+  "stand": "2026-11-30 01:30",
   "dateien": [
     {
       "pfad": ".DS_Store",
@@ -236,6 +236,12 @@
       "grund": ""
     },
     {
+      "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/06_Woche-Portfolioabgabe/PDA_Stanzel_Sebastian_WS26-27_Sitzung06.docx",
+      "status": "notiz",
+      "ziel": "40 Portfolio/Abgaben/Sitzung 06 (Quelle).md",
+      "grund": ""
+    },
+    {
       "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/06_Woche-Portfolioabgabe/Projektplanung Data Analytics.docx",
       "status": "notiz",
       "ziel": "40 Portfolio/Abgaben/Sitzung 06 (Quelle).md",
@@ -278,6 +284,48 @@
       "grund": ""
     },
     {
+      "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/Abb_Boxplot_Genauigkeit.png",
+      "status": "unbekannt",
+      "ziel": "",
+      "grund": ""
+    },
+    {
+      "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/Abb_Boxplot_Vollstaendigkeit.png",
+      "status": "unbekannt",
+      "ziel": "",
+      "grund": ""
+    },
+    {
+      "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/Abb_Boxplot_Zeitaufwand.png",
+      "status": "unbekannt",
+      "ziel": "",
+      "grund": ""
+    },
+    {
+      "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/PDA_Do_Trung_WS26-27_Sitzung06.pdf",
+      "status": "unbekannt",
+      "ziel": "",
+      "grund": ""
+    },
+    {
+      "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/PDA_Do_Trung_WS26-27_Sitzung06.tex",
+      "status": "unbekannt",
+      "ziel": "",
+      "grund": ""
+    },
+    {
+      "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/PDA_Do_Trung_WS26-27_Sitzung07.pdf",
+      "status": "unbekannt",
+      "ziel": "",
+      "grund": ""
+    },
+    {
+      "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/PDA_Do_Trung_WS26-27_Sitzung07.tex",
+      "status": "unbekannt",
+      "ziel": "",
+      "grund": ""
+    },
+    {
       "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/archive_filelist.csv",
       "status": "ausgeschlossen",
       "ziel": "",
@@ -290,7 +338,15 @@
       "grund": "Archiv enthält ausschließlich die leere Download-Liste archive_filelist.csv, keine Kursinhalte"
     }
   ],
-  "unbekannt": [],
+  "unbekannt": [
+    "Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/Abb_Boxplot_Genauigkeit.png",
+    "Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/Abb_Boxplot_Vollstaendigkeit.png",
+    "Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/Abb_Boxplot_Zeitaufwand.png",
+    "Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/PDA_Do_Trung_WS26-27_Sitzung06.pdf",
+    "Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/PDA_Do_Trung_WS26-27_Sitzung06.tex",
+    "Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/PDA_Do_Trung_WS26-27_Sitzung07.pdf",
+    "Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/PDA_Do_Trung_WS26-27_Sitzung07.tex"
+  ],
   "ohne_text": [],
   "wochen_mit_dateien": [
     "01",
@@ -303,9 +359,9 @@
   ],
   "wochen_ohne_frist": [],
   "zaehlung": {
-    "notiz": 37,
+    "notiz": 38,
     "manuell": 2,
     "ausgeschlossen": 9,
-    "unbekannt": 0
+    "unbekannt": 7
   }
 }

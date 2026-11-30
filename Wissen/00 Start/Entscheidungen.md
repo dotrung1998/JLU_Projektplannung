@@ -703,6 +703,36 @@ Commits nicht einordnen. Die Tageslauf-Daten vom 26.–28.11. sind neuer als der
 Stand und enthalten die fortgeschriebenen Überfälligkeitstage; `board.log` ist ein
 Protokoll und darf keine Zeile verlieren.
 
+## 2026-11-30 — 3.2 berichtet 30 Minuten Einrichtung, die Rohdatenzeile bleibt bei 25
+
+**Entscheidung.** Die überarbeitete 3.2 nennt **30 Min** Einrichtung und **60 Min**
+automatischen Aufwand, also den Wert aus dem Protokoll von Person B, und sagt im selben
+Absatz, dass im Conceptboard 25 Minuten stehen (Gruppenentscheidung 22.11.2026). Die
+Rohdatenzeile selbst bleibt unverändert.
+
+**Grund.** Das Protokoll belegt die 30 Minuten mit Inhalt (Softwareauswahl, Konto-Upgrade,
+Vortest), für die 25 Minuten im Board gibt es keinen Beleg. In der ersten Fassung standen
+die 25 aus der Zeile, was dem eigenen Protokoll widersprach. 4.1 ist nicht betroffen, weil
+dort nur die Mittelwerte über alle Gruppen eingehen.
+
+**Verworfen.** Die 25 Minuten unkommentiert übernehmen (Widerspruch zum eigenen Protokoll);
+die Zeile selbst auf 30 korrigieren (das ist eine Gruppenentscheidung, nicht die eigene).
+
+## 2026-11-30 — Keine Spaltenbezeichnung `b1`/`b2` in der eigenen 3.2
+
+**Entscheidung.** Der individuelle Abschnitt sagt nur, dass die eigenen Urteile unabhängig
+in die Rohdatenzeile eingegangen sind, ohne `b1` oder `b2` zu nennen.
+
+**Grund.** Die Zuordnung ist in den eigenen Unterlagen widersprüchlich. `Status.md` notiert
+`b1 = Trung`, die Werte in der Zeile gehören aber zu D und stehen in `b1` (14/21 = 66,6 %,
+7,5/14 = 53,6 %), während `b2` die Werte von C enthält (18/23, 20/23, 91,7 %, 97,5 %). Eine
+der beiden Angaben ist falsch. Die Abgabe soll keine unbelegte Behauptung enthalten, und
+für κ ist die Bezeichnung ohne Wirkung.
+
+**Verworfen.** `b1` schreiben (Gruppenkonvention, passt nicht zu den Werten); `b2`
+schreiben (passt zu den Werten, widerspricht der Notiz); die Frage vor der Abgabe klären
+(01.12. ist zu nah, die Bezeichnung ist nicht prüfungsrelevant).
+
 **Verworfen.** Merge-Commit statt Rebase (hätte beide Kennungen erhalten, passt aber
 nicht zum Fast-Forward-Ablauf von `sync_pull.sh`); `git push --force` (hätte die drei
 Tagesläufe auf dem Remote überschrieben); die Konflikte in den Auto-Dateien von Hand

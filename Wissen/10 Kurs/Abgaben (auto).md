@@ -1,12 +1,12 @@
 ---
 titel: Abgaben (auto)
-stand: 2026-11-29
+stand: 2026-11-30
 automatisch: true
 ---
 
 # Abgaben (automatisch)
 
-Lauf: 2026-11-29 13:21. Quelle: `Lecture_07-MDA-15_Projektplanung_Data_Analytics/`.
+Lauf: 2026-11-30 01:30. Quelle: `Lecture_07-MDA-15_Projektplanung_Data_Analytics/`.
 
 | Woche | Zettel | Fällig | Dateien | Stand |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ Lauf: 2026-11-29 13:21. Quelle: `Lecture_07-MDA-15_Projektplanung_Data_Analytics
 | 03 | 2.1 | 2026-11-10 | 1 | eigene PDF vorhanden |
 | 04 | 2.2 | 2026-11-17 | 1 | eigene PDF vorhanden |
 | 05 | 3.1 | 2026-11-24 | 5 | eigene PDF vorhanden |
-| 06 | 3.2 | 2026-12-01 | 4 | eigene PDF vorhanden |
+| 06 | 3.2 | 2026-12-01 | 5 | eigene PDF vorhanden |
 | 07 | 4.1 | 2026-12-08 | 6 | eigene PDF vorhanden |
 | 08 | folgt | — | 0 | leer |
 | 09 | folgt | — | 0 | leer |

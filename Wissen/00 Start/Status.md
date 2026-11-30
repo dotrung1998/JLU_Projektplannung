@@ -30,19 +30,19 @@ Dokumente. Letzter Termin ist der 15.12.2026; die Frist vorher beim Dozenten erf
 ([[Offene Entscheidungen]]).
 
 <!-- AUTO:START -->
-**Fristen (automatisch, Stand 2026-11-29)**
+**Fristen (automatisch, Stand 2026-11-30)**
 
 | Termin | Was | Abstand | Wer |
 |---|---|---|---|
 | 2026-11-22, 10:00 | Gruppenmeeting Gruppe 11 (Datenerhebung) | erledigt 22.11.2026 | team |
-| 2026-11-23, 12:00 | Rohdaten-Zeile Gruppe 11 im Conceptboard | **überfällig seit 6 T.** | team |
+| 2026-11-23, 12:00 | Rohdaten-Zeile Gruppe 11 im Conceptboard | **überfällig seit 7 T.** | team |
 | 2026-11-24 | Abgabe Übungszettel 3.1 (Ordner 05) | erledigt 23.11.2026 | person |
-| 2026-11-29, 19:00 | Besprechung Gruppe 11 zum Stand von 3.2 und 4.1 | **heute** | team |
-| 2026-12-01 | Abgabe Übungszettel 3.2 (Ordner 06) und vier IRR-Werte | in 2 Tagen | person |
-| 2026-12-04, 10:00 | Sitzung 8: IMRAD und Diskussion, digital | in 5 Tagen | — |
-| 2026-12-08 | Abgabe Übungszettel 4.1 (Ordner 07) | in 9 Tagen | person |
-| 2026-12-08 | Sitzung 9: KI-Tools im akademischen Arbeiten I | in 9 Tagen | — |
-| 2026-12-15 | Gesamtportfolio in Stud.IP abgeben | in 16 Tagen | person |
+| 2026-11-29, 19:00 | Besprechung Gruppe 11 zum Stand von 3.2 und 4.1 | **überfällig seit 1 T.** | team |
+| 2026-12-01 | Abgabe Übungszettel 3.2 (Ordner 06) und vier IRR-Werte | morgen | person |
+| 2026-12-04, 10:00 | Sitzung 8: IMRAD und Diskussion, digital | in 4 Tagen | — |
+| 2026-12-08 | Abgabe Übungszettel 4.1 (Ordner 07) | in 8 Tagen | person |
+| 2026-12-08 | Sitzung 9: KI-Tools im akademischen Arbeiten I | in 8 Tagen | — |
+| 2026-12-15 | Gesamtportfolio in Stud.IP abgeben | in 15 Tagen | person |
 
 Board: 11 von 21 Karten erledigt. Details in [[Board]], Quellenstand in [[Abgaben (auto)]].
 <!-- AUTO:END -->
@@ -74,6 +74,17 @@ in `90 Anhänge/Gruppe/`; Inhalt, Gegenrechnung und Auffälligkeiten stehen in
 Abschlussbericht den Teil Aufbereitung und Begründung an ([[Offene Entscheidungen]],
 Punkt 8). Beide `Entwurf/`-`.tex` laufen mit pdfLaTeX durch (je eine Seite),
 die zweiseitigen Originale ebenfalls.
+
+**Stand 30.11.:** Die Besprechung ist gelaufen. Einzige offene Änderung im Repo ist
+Sebastians **Endfassung zu 3.2** (`06_Woche/PDA_Stanzel_Sebastian_WS26-27_Sitzung06.docx`,
+30.11. 01:20). Unterschiede zur eigenen Fassung: Einrichtung **30 Min** statt 25, damit
+**60 Min** automatisch statt 55; neu die Schwierigkeit, dass die Aufnahme Eigennamen und
+seltene Begriffe nur unzureichend erkennt; neu die Begründung, warum die Items 22 und 23
+fehlen (Person A stellte wegen der Mitschrift seine Bachelorarbeit nicht vor). Seine
+Tabelle führt C und D weiterhin vertauscht ([[Offene Entscheidungen]], Punkt 7). Die eigene
+3.2 ist daraufhin überarbeitet: **eine** Tabelle statt zwei, 30 und 60 statt 25 und 55,
+die Abweichung zur Rohdatenzeile im Text benannt, Umbruch an der Absatzgrenze, **zwei
+Seiten**. Die einseitige `Entwurf/`-Fassung trägt dieselbe Korrektur.
 
 **Stand 22.11., 12:05:** Das Meeting ist gelaufen (**10:14–10:55**, **n = 6**, N = 23).
 Beide Protokolle liegen vor: [[Aufnahme Auto Tianshu]] und [[Manuelles Protokoll 22-11]];
@@ -174,7 +185,7 @@ Die deutsche Sprechfassung für die Zusammenfassung der Sitzungen 2 und 3 liegt 
 | 03 | 2.1 „Was würde ich beim nächsten Mal anders machen?" | 10.11.2026 | `…Sitzung03.pdf` | abgegeben |
 | 04 | 2.2 „Was wollen wir eigentlich herausfinden?" | 17.11.2026 | `…Sitzung04.pdf` | abgegeben |
 | 05 | 3.1 „Wie messen wir, ob unsere Hypothese stimmt?" | 24.11.2026 | `…Sitzung05.tex` / `.pdf` | **abgegeben 23.11.** (korrekte PDF; falsche Datei noch im Ordner) |
-| 06 | 3.2 „Wir setzen um und dokumentieren." | 01.12.2026 | `…Sitzung06.tex` / `.pdf` | **gesetzt 29.11.**, Abgabe in Stud.IP offen |
+| 06 | 3.2 „Wir setzen um und dokumentieren." | 01.12.2026 | `…Sitzung06.tex` / `.pdf` | **gesetzt 29.11., überarbeitet 30.11.** (30/60 Min., eine Tabelle, 2 Seiten), Abgabe in Stud.IP offen |
 | 07 | 4.1 „Was sagen unsere Ergebnisse und was nicht?" | 08.12.2026 | `…Sitzung07.tex` / `.pdf` | **gesetzt 29.11.**, Abgabe in Stud.IP offen |
 
 Für das Gesamtportfolio braucht jede Seite eine PDF. Aus 01 und 02 lässt sich mit

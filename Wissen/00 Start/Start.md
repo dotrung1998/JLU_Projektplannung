@@ -108,6 +108,11 @@ für alle Gruppen und wird in Sitzung 7 zusammengeführt ([[Messplan]]).
   vier κ-Werte, N-Abweichung 21 gegen 23 offengelegt) und `…Sitzung07` (4.1, aggregierte
   Tabelle, drei Boxplots, drei Tests mit p-Wert und Cohen's d). Offen sind die Abgaben in
   Stud.IP und die C/D-Zuordnung bei der manuellen Bedingung ([[Offene Entscheidungen]]).
+- 30.11.2026: Die Besprechung ist gelaufen, Sebastian hat seine **Endfassung zu 3.2** als
+  `PDA_Stanzel_Sebastian_WS26-27_Sitzung06.docx` in `06_Woche` gelegt. Die eigene 3.2 ist
+  überarbeitet (eine gemeinsame Tabelle, Einrichtung **30 Min** und damit **60 Min**
+  automatisch, Abweichung zur Rohdatenzeile benannt, sauberer Seitenumbruch, weiterhin
+  **zwei Seiten**). C und D sind in seiner Tabelle weiter vertauscht.
 
 ## Landkarte
 

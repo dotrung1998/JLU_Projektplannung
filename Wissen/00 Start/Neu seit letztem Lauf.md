@@ -1,39 +1,40 @@
 ---
 titel: Neu seit letztem Lauf
-stand: 2026-11-29
+stand: 2026-11-30
 ---
 
 # Neu seit letztem Lauf
 
-Lauf: 2026-11-29 13:21
+Lauf: 2026-11-30 01:30
 
 ## Neu (0)
 
 _nichts_
 
-## Geändert (10)
+## Geändert (1)
 
-- `00_Materialien/Planungsdokumente_für_Gruppenarbeit/Gruppenmeeting_Leitfragen_PDA_WiSe26-27.pdf`
-- `00_Materialien/Planungsdokumente_für_Gruppenarbeit/Messplan-Messvorgaben_Gruppenprojekt_PDA_WiSe26-27.pdf`
-- `00_Materialien/Planungsdokumente_für_Gruppenarbeit/Schablone_A_Vollstaendigkeit_PDA_WiSe26-27.docx`
-- `00_Materialien/Planungsdokumente_für_Gruppenarbeit/Schablone_B_Genauigkeit_PDA_WiSe26-27.docx`
-- `00_Materialien/Übungszettel/PDA_Uebungszettel_1_WiSe26-27.pdf`
-- `00_Materialien/Übungszettel/PDA_Uebungszettel_2_WiSe26-27.pdf`
-- `00_Materialien/Übungszettel/PDA_Uebungszettel_3_WiSe26-27.pdf`
-- `00_Materialien/Übungszettel/PDA_Uebungszettel_4_WiSe26-27.pdf`
-- `00_Materialien/Übungszettel/PDA_Uebungszettel_5_WiSe26-27.pdf`
-- `00_Materialien/Übungszettel/PDA_Uebungszettel_6_WiSe26-27.pdf`
+- `Lecture/06_Woche-Portfolioabgabe`
 
-## Unverändert: 20 Quellen
+## Unverändert: 29 Quellen
 
 ## Abdeckung
 
-- Quellen gesamt: **48**
-- durch Notiz: 37 · manuell beschrieben: 2 · ausgeschlossen: 9 · **unbekannt: 0**
+- Quellen gesamt: **56**
+- durch Notiz: 38 · manuell beschrieben: 2 · ausgeschlossen: 9 · **unbekannt: 7**
 
-Alle Quellen sind erfasst oder begründet ausgeschlossen.
+**Unbekannt (weder Notiz noch Ausschluss):**
 
-**Abgabe mit Dateien, aber ohne bekannte Frist:** Sitzung 07 — Frist in `fristen.json` nachtragen.
+- `Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/Abb_Boxplot_Genauigkeit.png`
+- `Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/Abb_Boxplot_Vollstaendigkeit.png`
+- `Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/Abb_Boxplot_Zeitaufwand.png`
+- `Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/PDA_Do_Trung_WS26-27_Sitzung06.pdf`
+- `Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/PDA_Do_Trung_WS26-27_Sitzung06.tex`
+- `Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/PDA_Do_Trung_WS26-27_Sitzung07.pdf`
+- `Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/PDA_Do_Trung_WS26-27_Sitzung07.tex`
+
+> Diese Dateien tragen möglicherweise Kursinformation und sind noch nicht
+> erfasst. Entweder einlesen oder in `_tools/abdeckung-regeln.json` mit Grund
+> ausschließen.
 
 ## Was jetzt zu tun ist
 

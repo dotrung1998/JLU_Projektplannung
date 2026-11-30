@@ -85,6 +85,10 @@ Einzelurteilen beider Personen berechnet sind.
 [[Entscheidungen]]) und D kurz um Bestätigung bitten, damit die Gruppenfassung im
 Conceptboard nicht dauerhaft anders steht.
 
+**Stand 30.11.2026:** Die Endfassung von Sebastian (`PDA_Stanzel_Sebastian_WS26-27_Sitzung06.docx`,
+30.11.) führt C und D bei Vollständigkeit und Genauigkeit weiterhin vertauscht, auch bei den
+automatischen Werten. Die eigenen Zahlen stammen aus den Schablonen und bleiben unverändert.
+
 **Blockiert:** nichts. Die Abgabe 3.2 bis 01.12. ist davon unabhängig.
 
 ## 8. Wird Sebastians Aufbereitung die gemeinsame Grundlage für 4.1?
@@ -100,3 +104,16 @@ Textteil vorher abgrenzen (wer schreibt Aufbereitung und Begründung, was steht 
 
 **Blockiert:** ABSCHLUSSBERICHT (Aufbereitungsteil) und Anhang-Code, nicht die Abgaben
 3.2 und 4.1.
+
+## 9. Stehen in der Rohdatenzeile 25 oder 30 Minuten Einrichtung?
+
+**Stand 30.11.2026:** offen, betrifft die Gruppe. Das Protokoll von Person B nennt **30
+Min** (Softwareauswahl, Konto-Upgrade, Vortest), die Zeile im Conceptboard trägt **25 Min**
+(Gruppenentscheidung 22.11.2026). Die eigene 3.2 berichtet 30 und nennt die Abweichung
+([[Entscheidungen]]).
+
+**Empfehlung.** Die Zeile angleichen lassen, wenn die Gruppe zustimmt, und die Änderung mit
+Datum im Conceptboard vermerken. Bis dahin bleibt sie unverändert, weil 4.1 und die
+Gruppenauswertung auf ihr aufbauen.
+
+**Blockiert:** nichts, die Abgabe 3.2 bis 01.12. steht.
