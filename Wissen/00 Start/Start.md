@@ -122,6 +122,11 @@ für alle Gruppen und wird in Sitzung 7 zusammengeführt ([[Messplan]]).
   bringt das vierte Hypothesenpaar (Zufriedenheit) zurück, es bleibt **nicht untersucht**
   und wird in der Diskussion ausdrücklich so benannt.
 
+- 07.12.2026: Übungszettel 4.1 sprachlich nachgeschärft — Frage 5 auf vier Sätze
+  gekürzt, Komma-Splice aufgelöst, „Signatur“ durch die Vorzeichenkonvention von
+  Cohen's $d$ ersetzt. PDF neu gebaut: zwei Seiten, keine Overfull-Box. Abgabe in
+  Stud.IP steht aus.
+
 ## Landkarte
 
 | Notiz | Inhalt |

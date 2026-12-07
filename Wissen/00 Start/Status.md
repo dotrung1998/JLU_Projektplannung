@@ -209,7 +209,7 @@ Die deutsche Sprechfassung für die Zusammenfassung der Sitzungen 2 und 3 liegt 
 | 04 | 2.2 „Was wollen wir eigentlich herausfinden?" | 17.11.2026 | `…Sitzung04.pdf` | abgegeben |
 | 05 | 3.1 „Wie messen wir, ob unsere Hypothese stimmt?" | 24.11.2026 | `…Sitzung05.tex` / `.pdf` | **abgegeben 23.11.** (korrekte PDF; falsche Datei noch im Ordner) |
 | 06 | 3.2 „Wir setzen um und dokumentieren." | 01.12.2026 | `…Sitzung06.tex` / `.pdf` | **gesetzt 29.11., überarbeitet 30.11.** (30/60 Min., eine Tabelle, 2 Seiten), **abgegeben 30.11.2026, 02:17** |
-| 07 | 4.1 „Was sagen unsere Ergebnisse und was nicht?" | 08.12.2026 | `…Sitzung07.tex` / `.pdf` | **gesetzt 29.11.**, Abgabe in Stud.IP offen; 07.12. gegen Sebastians 4.1-docx geprüft, Kennwerte identisch |
+| 07 | 4.1 „Was sagen unsere Ergebnisse und was nicht?" | 08.12.2026 | `…Sitzung07.tex` / `.pdf` | **gesetzt 29.11.**, Abgabe in Stud.IP offen; 07.12. gegen Sebastians 4.1-docx geprüft, Kennwerte identisch; Frage 5 gestrafft, PDF neu gebaut |
 | 08 | 4.2 „Der wissenschaftliche Artikel" | 15.12.2026 | `…Sitzung08.tex` / `.pdf` | **gesetzt 07.12.**, 3 Seiten, Abgabe in Stud.IP offen |
 
 Für das Gesamtportfolio braucht jede Seite eine PDF. Aus 01 und 02 lässt sich mit
