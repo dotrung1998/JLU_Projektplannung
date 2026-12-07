@@ -128,7 +128,8 @@ für alle Gruppen und wird in Sitzung 7 zusammengeführt ([[Messplan]]).
   Stud.IP steht aus.
 
 - 07.12.2026: `lernserver.html` gebaut — 31 Kanäle zu Sitzungen, Zetteln, Projekt,
-  Portfolio und Werkzeugen, dazu Suche, zwölf Quizfragen, Glossar und Lesefortschritt.
+  Portfolio und Werkzeugen, mit Suche, Threads, DE/VI-Umschaltung je Nachricht,
+  Profilfilter, zwölf Quizfragen, Glossar mit Spickzettel und Lesefortschritt.
   Inhalte aus Seminarplan, Status und den eigenen Abgaben, jede Nachricht mit Quelle.
 
 ## Landkarte
