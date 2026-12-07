@@ -6,7 +6,7 @@ automatisch: true
 
 # Abgaben (automatisch)
 
-Lauf: 2026-12-07 16:35. Quelle: `Lecture_07-MDA-15_Projektplanung_Data_Analytics/`.
+Lauf: 2026-12-07 16:45. Quelle: `Lecture_07-MDA-15_Projektplanung_Data_Analytics/`.
 
 | Woche | Zettel | Fällig | Dateien | Stand |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@ Lauf: 2026-12-07 16:35. Quelle: `Lecture_07-MDA-15_Projektplanung_Data_Analytics
 | 04 | 2.2 | 2026-11-17 | 1 | eigene PDF vorhanden |
 | 05 | 3.1 | 2026-11-24 | 5 | eigene PDF vorhanden |
 | 06 | 3.2 | 2026-12-01 | 5 | eigene PDF vorhanden |
-| 07 | 4.1 | 2026-12-08 | 6 | eigene PDF vorhanden |
+| 07 | 4.1 | 2026-12-08 | 7 | eigene PDF vorhanden |
 | 08 | 4.2 | 2026-12-15 | 5 | eigene PDF vorhanden |
 | 09 | folgt | — | 0 | leer |
 | 10 | Gesamtportfolio | 2026-12-15 | 0 | leer |

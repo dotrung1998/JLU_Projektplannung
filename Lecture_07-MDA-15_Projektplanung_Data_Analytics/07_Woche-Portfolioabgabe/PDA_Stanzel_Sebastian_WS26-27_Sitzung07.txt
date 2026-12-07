@@ -1,0 +1,52 @@
+**Projektplanung Data Analytics – Übungszettel 4.1**
+
+**Teil A – Aggregierte Ergebnisdarstellung**
+
+Frage 1:
+
+| Messgröße | Bedingung | N[[1]](#footnote-1) | Mittelwert[[2]](#footnote-2) | Standardabweichung[[3]](#footnote-3) | Median[[4]](#footnote-4) |
+| --- | --- | --- | --- | --- | --- |
+| Zeitaufwand (mm:ss) | Manuell | 18 | 84:23 | 26:29 | 76:30 |
+| Zeitaufwand (mm:ss) | Automatisch | 18 | 51:56 | 56:10 | 28:00 |
+| Vollständigkeit (%) | Manuell | 16 | 85,74 | 8,02 | 85,26 |
+| Vollständigkeit (%) | Automatisch | 16 | 91,05 | 4,63 | 91,20 |
+| Genauigkeit (%) | Manuell | 16 | 89,36 | 6,18 | 89,65 |
+| Genauigkeit (%) | Automatisch | 16 | 95,35 | 3,97 | 96,55 |
+
+Frage 2:
+
+**[Image]** **[Image]**
+
+[Image]
+
+Aus dem Boxplot für die Variable Zeitaufwand geht hervor, dass die automatisierte Protokollierung einen niedrigeren Mittelwert und Median als die manuelle Protokollierung aufweist. Ferner ist zu erkennen, dass die automatisierte Protokollierung eine deutlich höhere Streuung sowie zwei auffällige Ausreißer aufweist. Bei der Variable Vollständigkeit erzielt die automatische Protokollierung einen höheren Mittelwert und Median bei gleichzeitig geringerer Streuung. Die Variable Genauigkeit weist ebenfalls einen höheren Mittelwert und Median sowie eine geringere Streuung bei der automatischen Protokollierung auf.
+
+**Teil B - Statistische Einordnung und Interpretation**
+
+Frage 3:
+
+| Messgröße | N | Shapiro-Wilk (p) | Test[[5]](#footnote-5) | Testrichtung | p-Wert | Cohen's d | Signifikant |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Zeitaufwand (mm:ss) | 18 | 0,0459 | Wilcoxon-Test | Zweiseitig | 0,0208 | 0,6029 | Ja |
+| Vollständigkeit (%) | 16 | 0,2726 | Gepaarter t-Test | Zweiseitig | 0,0118 | -0,7160 | Ja |
+| Genauigkeit (%) | 16 | 0,4822 | Gepaarter t-Test | Zweiseitig | 0,0054 | -0,8125 | Ja |
+
+Der Unterschied bei der Variable Zeitaufwand ist statistisch signifikant. Cohen’s d zeigt einen mittleren Effekt. Die gemessene Zeitersparnis spricht somit für eine praktische Bedeutsamkeit. Der Unterschied bei der Variablen Vollständigkeit ist ebenfalls statistisch signifikant. Cohen’s d zeigt einen mittleren Effekt. Die Verbesserung kann somit im Arbeitsalltag praktisch bedeutsam sein. Der Unterschied der Variablen Genauigkeit ist ebenfalls statistisch signifikant. Cohen’s d zeigt einen großen Effekt. Die Verbesserung spricht für eine praktische Bedeutsamkeit.
+
+Frage 4:
+
+Es kann festgehalten werden, dass die Ergebnisse alle drei ursprünglich formulierten Alternativhypothesen stützen (siehe Übungszettel 2.2). Die automatische Protokollierung weist im Durchschnitt einen geringeren Zeitaufwand sowie eine höhere Vollständigkeit und Genauigkeit auf. Daraus lässt sich jedoch nicht ableiten, dass die automatische Protokollierung bei allen Gruppen überlegen ist. Aufgrund der geringen Stichprobengröße und des spezifischen Szenarios lassen sich die Ergebnisse nur bedingt verallgemeinern. Alternative Erklärungen für die Unterschiede könnten die verwendeten Werkzeuge, die Vorkenntnisse der Beteiligten sowie die Subjektivität der Bewertungen sein.
+
+**Individueller Abschnitt**
+
+Frage 5:
+
+1.  Anzahl der Gruppen mit vollständigen Messwerten für beide Bedingungen je Messgröße [↑](#footnote-ref-1)
+
+2.  [↑](#footnote-ref-2)
+
+3.  [↑](#footnote-ref-3)
+
+4.  [↑](#footnote-ref-4)
+
+5.  Signifikanzniveau von a = 0,05 [↑](#footnote-ref-5)

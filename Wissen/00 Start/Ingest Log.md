@@ -6,6 +6,7 @@ titel: Ingest Log
 
 | Zeitpunkt | Aktion | Quelle | Ziel |
 |---|---|---|---|
+| 2026-12-07 16:45 | geändert | `Lecture/07_Woche-Portfolioabgabe` | `40 Portfolio/Abgaben/Sitzung 07 (Quelle).md` |
 | 2026-12-07 16:35 | neu | `00_Materialien/Übungszettel/PDA_Uebungszettel_8_WiSe26-27.txt` | `20 Sitzungen/Übungszettel 8 (Quelle).md` |
 | 2026-12-07 16:35 | neu | `Lecture/08_Woche-Portfolioabgabe` | `40 Portfolio/Abgaben/Sitzung 08 (Quelle).md` |
 | 2026-11-30 02:12 | geändert | `Lecture/07_Woche-Portfolioabgabe` | `40 Portfolio/Abgaben/Sitzung 07 (Quelle).md` |

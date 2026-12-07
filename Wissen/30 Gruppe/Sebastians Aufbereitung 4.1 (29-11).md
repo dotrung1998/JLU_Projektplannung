@@ -1,6 +1,6 @@
 ---
 titel: Sebastians Aufbereitung 4.1 (29-11)
-stand: 2026-11-29
+stand: 2026-12-07
 ---
 
 # Sebastians Aufbereitung 4.1 (29-11)
@@ -103,3 +103,20 @@ Die Zahlen der eigenen 4.1 sind mit seiner Tabelle **reproduzierbar**; es gibt k
 Widerspruch zwischen seinem Stand und `…Sitzung07.tex`. Zu entscheiden bleibt, ob seine
 Tabelle und sein Skript die gemeinsame Grundlage für den Abschlussbericht werden
 ([[Offene Entscheidungen]], Punkt 8).
+
+## Sebastians eigene Abgabe zu 4.1 (07.12.2026)
+
+Seine eigene Fassung liegt seit 07.12. als Textauszug in
+`07_Woche-Portfolioabgabe/PDA_Stanzel_Sebastian_WS26-27_Sitzung07.txt`.
+
+**Befund.** Inhaltlich ist sie mit dem Gruppendokument in `07_Woche`
+(`Projektplanung Data Analytics.docx`) identisch, auch in den Kennwerten. Zwei Unterschiede:
+die Zeitzeilen heißen dort **`(mm:ss)`** statt `(min)`, und Frage 5 (individueller Abschnitt)
+enthält **keinen Text**, nur die Fußnotenliste.
+
+**Folge für die eigene 4.1.** Keine Änderung nötig. Alle Kennwerte stimmen mit der eigenen
+`.tex` überein: Mittelwerte, Standardabweichungen, Mediane, $N$ = 18 und 16, die drei
+Shapiro-Wilk-Werte, die drei Test-p-Werte und Cohen's $d$ (0,6029 / −0,7160 / −0,8125).
+Auch Testwahl (Wilcoxon beim Zeitaufwand, sonst gepaarter $t$-Test), Testrichtung
+(zweiseitig) und die Einordnung der Effekte (mittel, mittel, groß) sind gleich. Die Einheit
+`(mm:ss)` hatte die eigene Fassung bereits.

@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-07 16:35",
+  "stand": "2026-12-07 16:45",
   "dateien": [
     {
       "pfad": ".DS_Store",
@@ -284,6 +284,12 @@
       "grund": ""
     },
     {
+      "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/07_Woche-Portfolioabgabe/PDA_Stanzel_Sebastian_WS26-27_Sitzung07.txt",
+      "status": "notiz",
+      "ziel": "40 Portfolio/Abgaben/Sitzung 07 (Quelle).md",
+      "grund": ""
+    },
+    {
       "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/07_Woche-Portfolioabgabe/Projektplanung Data Analytics.docx",
       "status": "notiz",
       "ziel": "40 Portfolio/Abgaben/Sitzung 07 (Quelle).md",
@@ -396,7 +402,7 @@
   ],
   "wochen_ohne_frist": [],
   "zaehlung": {
-    "notiz": 44,
+    "notiz": 45,
     "manuell": 2,
     "ausgeschlossen": 9,
     "unbekannt": 7
