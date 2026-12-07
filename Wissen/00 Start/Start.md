@@ -127,6 +127,10 @@ für alle Gruppen und wird in Sitzung 7 zusammengeführt ([[Messplan]]).
   Cohen's $d$ ersetzt. PDF neu gebaut: zwei Seiten, keine Overfull-Box. Abgabe in
   Stud.IP steht aus.
 
+- 07.12.2026: `lernserver.html` gebaut — 31 Kanäle zu Sitzungen, Zetteln, Projekt,
+  Portfolio und Werkzeugen, dazu Suche, zwölf Quizfragen, Glossar und Lesefortschritt.
+  Inhalte aus Seminarplan, Status und den eigenen Abgaben, jede Nachricht mit Quelle.
+
 ## Landkarte
 
 | Notiz | Inhalt |

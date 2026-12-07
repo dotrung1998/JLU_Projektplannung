@@ -1,6 +1,6 @@
 ---
 titel: Entscheidungen
-stand: 2026-11-25
+stand: 2026-12-07
 ---
 
 # Entscheidungen
@@ -811,3 +811,17 @@ sich nichts, dort bleibt die Endung `.pdf`.
 
 **Verworfen.** Eine PDF aus dem Text neu setzen (wäre keine Quelle, sondern ein Eigenbau);
 die Datei ohne Notiz liegen lassen (Abdeckungswarnung bei jedem Lauf).
+
+## 2026-12-07 — Lernserver als eigene Datei neben dem Dashboard
+
+**Entscheidung.** `lernserver.html` liegt im Projektordner als eigenständige Lernfassung:
+31 Kanäle, Suche, zwölf Quizfragen, Glossar und Lesefortschritt. Das Dashboard in
+`Wissen/00 Start/dashboard.html` bleibt unverändert.
+
+**Grund.** Das Dashboard ist ein Statuswerkzeug (Countdown, Checkliste, Rechner). Der
+Lernserver braucht eine andere Struktur: Kapitel, Nachrichten mit Quellenangabe und
+Wiederholungsfragen zum Stoff.
+
+**Verworfen.** Das Dashboard erweitern (zwei Zwecke in einer Datei, Statusanzeige und Stoff
+würden sich gegenseitig verdrängen); die Inhalte nur im Vault lassen (kein Nachschlagen und
+keine Suche über die Abgaben hinweg).
