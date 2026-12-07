@@ -71,7 +71,7 @@ WEEKS = {
     "05": ("3.1", "2026-11-24"),
     "06": ("3.2", "2026-12-01"),
     "07": ("4.1", "2026-12-08"),
-    "08": ("folgt", ""),
+    "08": ("4.2", "2026-12-15"),
     "09": ("folgt", ""),
     "10": ("Gesamtportfolio", "2026-12-15"),
 }
@@ -176,12 +176,12 @@ def source_note(title: str, label: str, src: Path, body: str, hash_value: str) -
 
 def material_target(src: Path):
     name = src.name
-    m = re.match(r"PDA_Uebungszettel_(\d)_WiSe26-27\.pdf", name)
+    m = re.match(r"PDA_Uebungszettel_(\d)_WiSe26-27\.(?:pdf|txt)", name)
     if m:
         n = m.group(1)
         return (
             VAULT / "20 Sitzungen" / f"Übungszettel {n} (Quelle).md",
-            ATTACH / f"Übungszettel {n}.pdf",
+            ATTACH / f"Übungszettel {n}{src.suffix}",
             f"Übungszettel {n}",
         )
 

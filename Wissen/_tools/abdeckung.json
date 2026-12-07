@@ -1,5 +1,5 @@
 {
-  "stand": "2026-11-30 02:12",
+  "stand": "2026-12-07 16:35",
   "dateien": [
     {
       "pfad": ".DS_Store",
@@ -131,6 +131,12 @@
       "pfad": "00_Materialien/Übungszettel/PDA_Uebungszettel_7_WiSe26-27.pdf",
       "status": "notiz",
       "ziel": "20 Sitzungen/Übungszettel 7 (Quelle).md",
+      "grund": ""
+    },
+    {
+      "pfad": "00_Materialien/Übungszettel/PDA_Uebungszettel_8_WiSe26-27.txt",
+      "status": "notiz",
+      "ziel": "20 Sitzungen/Übungszettel 8 (Quelle).md",
       "grund": ""
     },
     {
@@ -284,6 +290,36 @@
       "grund": ""
     },
     {
+      "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/08_Woche-Portfolioabgabe/Abb_Boxplot_Genauigkeit.png",
+      "status": "notiz",
+      "ziel": "40 Portfolio/Abgaben/Sitzung 08 (Quelle).md",
+      "grund": ""
+    },
+    {
+      "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/08_Woche-Portfolioabgabe/Abb_Boxplot_Vollstaendigkeit.png",
+      "status": "notiz",
+      "ziel": "40 Portfolio/Abgaben/Sitzung 08 (Quelle).md",
+      "grund": ""
+    },
+    {
+      "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/08_Woche-Portfolioabgabe/Abb_Boxplot_Zeitaufwand.png",
+      "status": "notiz",
+      "ziel": "40 Portfolio/Abgaben/Sitzung 08 (Quelle).md",
+      "grund": ""
+    },
+    {
+      "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/08_Woche-Portfolioabgabe/PDA_Do_Trung_WS26-27_Sitzung08.pdf",
+      "status": "notiz",
+      "ziel": "40 Portfolio/Abgaben/Sitzung 08 (Quelle).md",
+      "grund": ""
+    },
+    {
+      "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/08_Woche-Portfolioabgabe/PDA_Do_Trung_WS26-27_Sitzung08.tex",
+      "status": "notiz",
+      "ziel": "40 Portfolio/Abgaben/Sitzung 08 (Quelle).md",
+      "grund": ""
+    },
+    {
       "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/Abb_Boxplot_Genauigkeit.png",
       "status": "unbekannt",
       "ziel": "",
@@ -355,11 +391,12 @@
     "04",
     "05",
     "06",
-    "07"
+    "07",
+    "08"
   ],
   "wochen_ohne_frist": [],
   "zaehlung": {
-    "notiz": 38,
+    "notiz": 44,
     "manuell": 2,
     "ausgeschlossen": 9,
     "unbekannt": 7

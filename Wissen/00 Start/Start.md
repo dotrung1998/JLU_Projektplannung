@@ -1,6 +1,6 @@
 ---
 titel: Start
-stand: 2026-11-25
+stand: 2026-12-07
 status: aktiv
 ---
 
@@ -113,6 +113,14 @@ für alle Gruppen und wird in Sitzung 7 zusammengeführt ([[Messplan]]).
   überarbeitet (eine gemeinsame Tabelle, Einrichtung **30 Min** und damit **60 Min**
   automatisch, Abweichung zur Rohdatenzeile benannt, sauberer Seitenumbruch, weiterhin
   **zwei Seiten**). C und D sind in seiner Tabelle weiter vertauscht.
+- 07.12.2026: Übungszettel 8 ist eingelesen (als Textauszug, das Original lag nicht vor), es
+  ist **Übungszettel 4.2 „Der wissenschaftliche Artikel“**: Abgabe **15.12.**, 2–3 Seiten
+  (max. 4), IMRAD plus individueller Abschnitt, Literatur nach APA 7. Die Abschnitte sind
+  per Poll bis 06.12. verteilt (Abstract Katarina, Introduction Tianshu, Methods Simon,
+  Results Sebastian, Discussion Dominik, **sprachliche Glättung Trung**). Die eigene Fassung
+  liegt als `.tex` und `.pdf` in `08_Woche` (drei Seiten, vier geprüfte Quellen). Der Zettel
+  bringt das vierte Hypothesenpaar (Zufriedenheit) zurück, es bleibt **nicht untersucht**
+  und wird in der Diskussion ausdrücklich so benannt.
 
 ## Landkarte
 
@@ -127,11 +135,12 @@ für alle Gruppen und wird in Sitzung 7 zusammengeführt ([[Messplan]]).
 | [[Offene Entscheidungen]] | was noch entschieden werden muss, mit Empfehlung |
 | [[Personen]] | sechs Gruppenmitglieder, bekannte Rollen, nächste Schritte |
 | [[Rollenvote 15-11]] | Poll-Ergebnis 15./16.11.: A, B, D belegt; C am 22.11. als Trung geklärt |
+| [[Rollenvote 4.2 (06-12)]] | Abschnittsverteilung für Übungszettel 4.2, Poll bis 06.12. |
 | [[Modulrahmen]] | Seminar, Prüfungsformen, Benennung, Abgabe |
 | [[Portfolio-Vorgaben]] | Aufbau, Formalia, KI-Offenlegung, Bewertungslogik |
 | [[Seminarplan]] | zehn Sitzungen mit Terminen und Themen |
 | [[Abgaben (auto)]] | welche Woche welche Datei enthält (automatisch) |
-| [[Sitzung 01]] … [[Sitzung 06]] | was gelehrt wurde und was davon ins Portfolio gehört |
+| [[Sitzung 01]] … [[Sitzung 08]] | was gelehrt wurde und was davon ins Portfolio gehört |
 | [[Gruppe 11]] | Mitglieder, Rollen aus 2.2, aktueller Stand |
 | [[Messplan]] | verbindliche Messvorgaben, verdichtet |
 | [[Messung 22-11]] | Ablauf, Rollen, Werkzeug, Zeitmessung für das Gruppenmeeting |

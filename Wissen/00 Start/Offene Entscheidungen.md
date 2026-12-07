@@ -1,6 +1,6 @@
 ---
 titel: Offene Entscheidungen
-stand: 2026-11-22
+stand: 2026-12-07
 ---
 
 # Offene Entscheidungen
@@ -123,3 +123,17 @@ Datum im Conceptboard vermerken. Bis dahin bleibt sie unverändert, weil 4.1 und
 Gruppenauswertung auf ihr aufbauen.
 
 **Blockiert:** nichts, die Abgabe 3.2 bis 01.12. steht.
+
+## 10. Gilt für die eigene 4.2 die gesetzte Fassung oder die Gruppenfassung?
+
+**Stand 07.12.2026:** offen. Die Abschnitte von Abstract bis Discussion sind per Poll
+verteilt ([[Rollenvote 4.2 (06-12)]]), die Entwürfe der anderen liegen im Projektordner
+noch nicht vor. Die eigene PDF ist deshalb aus den Gruppenständen 2.2, 3.2 und 4.1 gesetzt
+([[Entscheidungen]], 07.12.).
+
+**Empfehlung.** Die Abschnitte vor der Abgabe einsammeln, inhaltliche Abweichungen
+übernehmen und nur sprachlich glätten. Bleibt die Gruppenfassung inhaltlich anders, gilt für
+die eigene PDF die hier gesetzte Version, und die Abweichung wird in [[Entscheidungen]]
+vermerkt.
+
+**Blockiert:** nichts bis 15.12., danach die Einheitlichkeit der Gruppenfassung.

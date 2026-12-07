@@ -159,6 +159,14 @@
     "v": 2,
     "ziel": "20 Sitzungen/Übungszettel 7 (Quelle).md"
   },
+  "00_Materialien/Übungszettel/PDA_Uebungszettel_8_WiSe26-27.txt": {
+    "anhang": "90 Anhänge/Übungszettel 8.txt",
+    "eingelesen": "2026-12-07 16:35",
+    "hash": "bd930fb96160153a05c3e3c3fddd1410fac2c0aaffe27863dfdd5d672416cee0",
+    "text": true,
+    "v": 2,
+    "ziel": "20 Sitzungen/Übungszettel 8 (Quelle).md"
+  },
   "Lecture/01_Woche-Portfolioabgabe": {
     "anhang_dir": "90 Anhänge/Abgaben/Sitzung 01",
     "eingelesen": "2026-11-21 21:12",
@@ -221,5 +229,17 @@
     ],
     "v": 2,
     "ziel": "40 Portfolio/Abgaben/Sitzung 07 (Quelle).md"
+  },
+  "Lecture/08_Woche-Portfolioabgabe": {
+    "anhang_dir": "90 Anhänge/Abgaben/Sitzung 08",
+    "eingelesen": "2026-12-07 16:35",
+    "hash": "b5ba3794e92c45b5c3046ca4a7125d4cf5716ebb9d960c2d610d0a729df05af5",
+    "ohne_text": [
+      "Abb_Boxplot_Genauigkeit.png",
+      "Abb_Boxplot_Vollstaendigkeit.png",
+      "Abb_Boxplot_Zeitaufwand.png"
+    ],
+    "v": 2,
+    "ziel": "40 Portfolio/Abgaben/Sitzung 08 (Quelle).md"
   }
 }

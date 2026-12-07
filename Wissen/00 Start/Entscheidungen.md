@@ -760,3 +760,54 @@ nicht zum Fast-Forward-Ablauf von `sync_pull.sh`); `git push --force` (hätte di
 Tagesläufe auf dem Remote überschrieben); die Konflikte in den Auto-Dateien von Hand
 zusammenmischen (die Dateien werden bei jedem Lauf neu erzeugt, die Handarbeit wäre beim
 nächsten `board_sync.py` wieder weg).
+
+## 2026-12-07 — Übungszettel 4.2 als vollständiges Manuskript aus den Gruppenständen
+
+**Entscheidung.** Die eigene Fassung von Übungszettel 4.2 (Mini-Artikel) wird als
+vollständiges IMRAD-Manuskript gesetzt: Abstract, Einleitung, Material und Methoden,
+Ergebnisse, Diskussion, individueller Abschnitt, Literaturverzeichnis. Grundlage sind die
+früheren Gruppenstände: 2.2 für Forschungsfrage und die vier Hypothesenpaare, 3.2 für
+Design, Werkzeug und Abweichungen vom Messplan, 4.1 für die aggregierte Tabelle, die drei
+Tests und die Effektstärken. Die Rolle aus dem Poll vom 06.12. (sprachliche Glättung) steht
+im individuellen Abschnitt.
+
+**Grund.** Der Zettel verlangt einen zusammenhängenden Text und eine Diskussion, die über
+die Ergebnisbeschreibung hinausgeht. Jede Person reicht eine eigene PDF ein, und die
+Abschnittsentwürfe der anderen lagen am 07.12. noch nicht vor. Alle Zahlen der eigenen
+Fassung sind belegt ([[Rohdaten]], [[Sebastians Aufbereitung 4.1 (29-11)]],
+`…Sitzung07.tex`), der Text kommt deshalb ohne neue Messung aus.
+
+**Verworfen.** Nur den eigenen Abschnitt abgeben (kein vollständiger Artikel, Formfehler);
+auf die Entwürfe der anderen warten (Frist 15.12., am selben Tag liegt das Gesamtportfolio);
+einen neuen Datensatz erheben (keine Zeit, ändert das Design).
+
+**Grenze.** Inhaltlich verantwortlich bleiben die im Poll genannten Personen für ihre
+Abschnitte. Vor der Abgabe wird abgeglichen. Weicht die Gruppenfassung ab, wird das hier
+vermerkt und nicht stillschweigend überschrieben.
+
+## 2026-12-07 — Literatur im Mini-Artikel nur mit geprüfter Quelle
+
+**Entscheidung.** Der Artikel zitiert vier Quellen: Camuffo et al. (2020), Janin et al.
+(2003), Murray et al. (2005), Nedoluzhko et al. (2022). Jede Angabe ist gegen DOI,
+Verlagsseite oder ACL Anthology geprüft. Das vierte Hypothesenpaar wird ohne Literatur
+benannt, weil es nicht untersucht wurde.
+
+**Grund.** Keine Angabe ohne Quelle gilt auch für eine Literaturempfehlung: Jahr, Band und
+Seiten sind selbst Belege. Camuffo et al. erscheint mit dem Jahr des Heftes (2020,
+Management Science 66(2), 564–586), obwohl der Online-Stand 2019 ist.
+
+**Verworfen.** Weitere Literatur aus dem Gedächtnis ergänzen (Risiko falscher Angaben); auf
+Literatur verzichten (der Zettel verlangt sie ausdrücklich).
+
+## 2026-12-07 — `ingest.py` liest auch Textauszüge der Übungszettel
+
+**Entscheidung.** `material_target()` erkennt `PDA_Uebungszettel_N_WiSe26-27.pdf` **und**
+`.txt`. Der Anhang behält die Endung der Quelle, die Notiz bleibt unter `20 Sitzungen`.
+Außerdem führt die Abgaben-Tabelle Woche 08 als Zettel 4.2 mit Frist 15.12.2026.
+
+**Grund.** Übungszettel 8 lag nur als Textauszug vor. Ohne die Änderung wäre die Notiz unter
+`90 Anhänge` gelandet und hätte nicht zu den Zetteln 1–7 gepasst. Für vorhandene PDFs ändert
+sich nichts, dort bleibt die Endung `.pdf`.
+
+**Verworfen.** Eine PDF aus dem Text neu setzen (wäre keine Quelle, sondern ein Eigenbau);
+die Datei ohne Notiz liegen lassen (Abdeckungswarnung bei jedem Lauf).

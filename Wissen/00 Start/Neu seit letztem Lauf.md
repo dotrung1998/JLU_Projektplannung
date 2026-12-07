@@ -1,26 +1,27 @@
 ---
 titel: Neu seit letztem Lauf
-stand: 2026-11-30
+stand: 2026-12-07
 ---
 
 # Neu seit letztem Lauf
 
-Lauf: 2026-11-30 02:12
+Lauf: 2026-12-07 16:35
 
-## Neu (0)
+## Neu (2)
+
+- `00_Materialien/Übungszettel/PDA_Uebungszettel_8_WiSe26-27.txt`
+- `Lecture/08_Woche-Portfolioabgabe`
+
+## Geändert (0)
 
 _nichts_
-
-## Geändert (1)
-
-- `Lecture/07_Woche-Portfolioabgabe`
 
 ## Unverändert: 29 Quellen
 
 ## Abdeckung
 
-- Quellen gesamt: **56**
-- durch Notiz: 38 · manuell beschrieben: 2 · ausgeschlossen: 9 · **unbekannt: 7**
+- Quellen gesamt: **62**
+- durch Notiz: 44 · manuell beschrieben: 2 · ausgeschlossen: 9 · **unbekannt: 7**
 
 **Unbekannt (weder Notiz noch Ausschluss):**
 

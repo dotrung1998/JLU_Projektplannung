@@ -58,6 +58,13 @@
     "detail": "Übungszettel folgt"
   },
   {
+    "id": "UEZ42",
+    "datum": "2026-12-15",
+    "titel": "Abgabe Übungszettel 4.2 (Ordner 08): Mini-Artikel",
+    "wer": "person",
+    "detail": "IMRAD, 2–3 Seiten (max. 4), Abstract bis Literatur plus individueller Abschnitt, APA 7"
+  },
+  {
     "id": "PORTFOLIO",
     "datum": "2026-12-15",
     "titel": "Gesamtportfolio in Stud.IP abgeben",

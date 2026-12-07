@@ -1,6 +1,6 @@
 ---
 titel: Status
-stand: 2026-11-23
+stand: 2026-12-07
 ---
 
 # Status
@@ -20,6 +20,7 @@ stand: 2026-11-23
 | Fr 04.12.2026, 10–12 | Sitzung 8, digital (verschoben vom 01.12.) | ☐ |
 | Di 08.12.2026 | Abgabe Übungszettel 4.1 (Ordner `07_Woche`) | ☐ |
 | Di 08.12.2026 | Sitzung 9: KI-Tools im akademischen Arbeiten I | ☐ |
+| Di 15.12.2026 | Abgabe Übungszettel 4.2 (Ordner `08_Woche`) — Mini-Artikel | ☐ |
 | Di 15.12.2026 | Sitzung 10: KI-Tools II, Abschluss — **Gesamtportfolio** | ☐ |
 
 Die Abstände rechnet der Block darunter bei jedem Lauf neu; die Tabelle hier ist die
@@ -30,24 +31,35 @@ Dokumente. Letzter Termin ist der 15.12.2026; die Frist vorher beim Dozenten erf
 ([[Offene Entscheidungen]]).
 
 <!-- AUTO:START -->
-**Fristen (automatisch, Stand 2026-11-30)**
+**Fristen (automatisch, Stand 2026-12-07)**
 
 | Termin | Was | Abstand | Wer |
 |---|---|---|---|
 | 2026-11-22, 10:00 | Gruppenmeeting Gruppe 11 (Datenerhebung) | erledigt 22.11.2026 | team |
-| 2026-11-23, 12:00 | Rohdaten-Zeile Gruppe 11 im Conceptboard | **überfällig seit 7 T.** | team |
+| 2026-11-23, 12:00 | Rohdaten-Zeile Gruppe 11 im Conceptboard | **überfällig seit 14 T.** | team |
 | 2026-11-24 | Abgabe Übungszettel 3.1 (Ordner 05) | erledigt 23.11.2026 | person |
-| 2026-11-29, 19:00 | Besprechung Gruppe 11 zum Stand von 3.2 und 4.1 | **überfällig seit 1 T.** | team |
-| 2026-12-01 | Abgabe Übungszettel 3.2 (Ordner 06) und vier IRR-Werte | morgen | person |
-| 2026-12-04, 10:00 | Sitzung 8: IMRAD und Diskussion, digital | in 4 Tagen | — |
-| 2026-12-08 | Abgabe Übungszettel 4.1 (Ordner 07) | in 8 Tagen | person |
-| 2026-12-08 | Sitzung 9: KI-Tools im akademischen Arbeiten I | in 8 Tagen | — |
-| 2026-12-15 | Gesamtportfolio in Stud.IP abgeben | in 15 Tagen | person |
+| 2026-11-29, 19:00 | Besprechung Gruppe 11 zum Stand von 3.2 und 4.1 | **überfällig seit 8 T.** | team |
+| 2026-12-01 | Abgabe Übungszettel 3.2 (Ordner 06) und vier IRR-Werte | **überfällig seit 6 T.** | person |
+| 2026-12-04, 10:00 | Sitzung 8: IMRAD und Diskussion, digital | **überfällig seit 3 T.** | — |
+| 2026-12-08 | Abgabe Übungszettel 4.1 (Ordner 07) | morgen | person |
+| 2026-12-08 | Sitzung 9: KI-Tools im akademischen Arbeiten I | morgen | — |
+| 2026-12-15 | Abgabe Übungszettel 4.2 (Ordner 08): Mini-Artikel | in 8 Tagen | person |
+| 2026-12-15 | Gesamtportfolio in Stud.IP abgeben | in 8 Tagen | person |
 
-Board: 12 von 21 Karten erledigt. Details in [[Board]], Quellenstand in [[Abgaben (auto)]].
+Board: 12 von 23 Karten erledigt. Details in [[Board]], Quellenstand in [[Abgaben (auto)]].
 <!-- AUTO:END -->
 
 ## Nächste Aktion
+
+**Stand 07.12.2026:** Übungszettel 8 ist eingelesen, es ist **Zettel 4.2 „Der
+wissenschaftliche Artikel“** (Abgabe **15.12.**, 2–3 Seiten, Obergrenze 4). Die
+Arbeitsteilung aus dem Poll vom 06.12. steht: Abstract Katarina, Introduction Tianshu,
+Methods Simon, Results Sebastian, Discussion Dominik, **sprachliche Glättung Trung**
+([[Rollenvote 4.2 (06-12)]], [[Sitzung 08]]). Die eigene Fassung ist als `.tex` und `.pdf`
+gesetzt (`08_Woche-Portfolioabgabe/PDA_Do_Trung_WS26-27_Sitzung08`, **drei Seiten**, vier
+geprüfte Quellen nach APA 7, individueller Abschnitt). **Nächstes:** die Abschnitte der
+anderen einsammeln und abgleichen, dann in Stud.IP hochladen. Offen bleiben die Abgaben
+3.2 (bis 01.12.) und 4.1 (bis 08.12.) in Stud.IP.
 
 **Stand 29.11.:** Gekürzte Entwurfsfassungen liegen in
 `Lecture_07-…/Entwurf/` (`PDA_Do_Trung_WS26-27_Sitzung06` für 3.2 und `…_Sitzung07` für
@@ -154,7 +166,7 @@ Zuweisung.
 
 | Person | Rolle (belegt) | Nächster Schritt | Frist |
 |---|---|---|---|
-| **Trung Do** | Qualitätssicherung · **Person C** | Schablone A+B für beide Protokolle, `b1` berechnen, 3.1-Review; eigene 3.1 am 23.11. hochgeladen | 22.11. 18:00 / 20:00; 24.11. |
+| **Trung Do** | Qualitätssicherung · **Person C** · sprachliche Glättung 4.2 | Schablone A+B für beide Protokolle, `b1` berechnen, 3.1-Review; 3.1 am 23.11. hochgeladen; 4.2 als `.tex`/`.pdf` gesetzt (07.12.) | 24.11.; 15.12. |
 | Sebastian Stanzel | Gruppensprecher, Moderator | Koordination, 3.1-Entwurf, Review, Rohdaten-Zeile gegenprüfen | 22.11. 20:00 |
 | Katarina Mechnikova | Qualitätssicherung · **Conceptboard** | Ergebnisse ins Conceptboard eintragen; keine Bewertung | 22.11. 20:00; 23.11. 12:00 |
 | Simon Borsch | Messung und Methode · Person A | Manuelles Protokoll liegt vor; **Mitschreibzeit zu klären** (Meeting 41 Min.); bis 13:00 in WhatsApp | 22.11. 13:00 |
@@ -198,6 +210,7 @@ Die deutsche Sprechfassung für die Zusammenfassung der Sitzungen 2 und 3 liegt 
 | 05 | 3.1 „Wie messen wir, ob unsere Hypothese stimmt?" | 24.11.2026 | `…Sitzung05.tex` / `.pdf` | **abgegeben 23.11.** (korrekte PDF; falsche Datei noch im Ordner) |
 | 06 | 3.2 „Wir setzen um und dokumentieren." | 01.12.2026 | `…Sitzung06.tex` / `.pdf` | **gesetzt 29.11., überarbeitet 30.11.** (30/60 Min., eine Tabelle, 2 Seiten), Abgabe in Stud.IP offen |
 | 07 | 4.1 „Was sagen unsere Ergebnisse und was nicht?" | 08.12.2026 | `…Sitzung07.tex` / `.pdf` | **gesetzt 29.11.**, Abgabe in Stud.IP offen |
+| 08 | 4.2 „Der wissenschaftliche Artikel" | 15.12.2026 | `…Sitzung08.tex` / `.pdf` | **gesetzt 07.12.**, 3 Seiten, Abgabe in Stud.IP offen |
 
 Für das Gesamtportfolio braucht jede Seite eine PDF. Aus 01 und 02 lässt sich mit
 `tectonic` eine erzeugen; das ist vor der Portfolio-Abgabe zu erledigen
