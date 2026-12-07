@@ -22,7 +22,6 @@ Kette: ROLLEN → MEETING → PROTO-A/PROTO-B → BEWERT-C/BEWERT-D → ROHDATEN
 - [ ] **REVIEW31 · 3.1-Entwurf gegenlesen und Änderungen vorschlagen** #team · fällig: 2026-11-22 — alle bis 20:00; Abgabe am Abend; eigene Fassung weiter bis 24.11. · → [[Sitzung 05]] · [[Portfolio Trung]] · überfällig (15 Tage)
 - [x] **BESPRECHUNG · Stand von 3.2 und 4.1 mit der Gruppe durchgehen** #team · fällig: 2026-11-29 — 19:00 angesetzt; Themen: C/D-Zuordnung bei der manuellen Bedingung, gekürzte Entwurfsfassungen (eine Seite), Abgabe 01.12. und 08.12. · → [[Sitzung 06]] · [[Sitzung 07]] · erledigt 30.11. — Sebastians Endfassung zu 3.2 liegt im Ordner
 - [ ] **IRR · Po, Pe, κ und gewichtetes κ je Variable** #team · fällig: 2026-12-01 — vier IRR-Werte mit Po und N berichten; Genauigkeits-IRR nur über die Schnittmenge · braucht: ROHDATEN · → [[Inter-Rater-Reliabilität]] · überfällig (6 Tage)
-- [ ] **UEZ32 · Übungszettel 3.2 abgeben** #person · fällig: 2026-12-01 — Durchführung, fünf Einzelzeiten und Summen, Schwierigkeiten, Vergleich mit dem Plan · → [[Sitzung 06]] · überfällig (6 Tage)
 - [ ] **ANONYM · Beide Protokolle anonymisieren** #person · fällig: 2026-12-15 — Namen durch Person A–D ersetzen, persönliche Daten entfernen, Inhalt unverändert · → [[Anhang-Checkliste]]
 - [ ] **PORTFOLIO · Gesamtportfolio zusammenstellen** #person · fällig: 2026-12-15 — zehn Seiten Kernteil, Deckblatt, Anhang; Abgabe in Stud.IP · → [[Portfolio Trung]]
 - [ ] **PDF0102 · PDF für die Zettel 1.1 und 1.2 erzeugen** #auto · beleg: "Lecture_07-MDA-15_Projektplanung_Data_Analytics/01_Woche-Portfolioabgabe/*Sitzung01.pdf" — betrifft nur das Gesamtportfolio, nicht die damalige Abgabe · Beleg fehlt
@@ -32,6 +31,7 @@ Kette: ROLLEN → MEETING → PROTO-A/PROTO-B → BEWERT-C/BEWERT-D → ROHDATEN
 
 
 ## Done
+- [x] **UEZ32 · Übungszettel 3.2 abgeben** #person · fällig: 2026-12-01 — Durchführung, fünf Einzelzeiten und Summen, Schwierigkeiten, Vergleich mit dem Plan · → [[Sitzung 06]] · erledigt 30.11.2026, 02:17 in Stud.IP hochgeladen
 - [x] **UEZ31 · Übungszettel 3.1 abgeben** #person · fällig: 2026-11-24 · beleg: "Lecture_07-MDA-15_Projektplanung_Data_Analytics/05_Woche-Portfolioabgabe/PDA_Do_Trung*" — eigene `.tex` und `.pdf` liegen vor (eine Seite, Frage 5 enthalten); korrekte PDF am 23.11. in Stud.IP hochgeladen; falsche Datei liegt noch im Abgabeordner, Klärung per Mail an Dr. Busse · → [[Sitzung 05]] · [[Portfolio Trung]] · Beleg vorhanden
 - [x] **TOOL · Otter.ai: Version, Art und Prompt dokumentieren** #team — geklärt am 22.11.: Otter.ai Pro Lite + Google Gemini Neon High; kommerziell; 30/10/20 Min.; Prompt in [[Aufnahme Auto Tianshu]] · → [[Rohdaten]]
 - [x] **PROTO-A · Manuelles Protokoll fertigstellen** #team — DOCX liegt vor; 10:14–10:55 (41 Min.); Nachbearbeitungszeit offen · → [[Manuelles Protokoll 22-11]]

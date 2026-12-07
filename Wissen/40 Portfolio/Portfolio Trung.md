@@ -17,7 +17,7 @@ Termin (15.12.2026). Vorgaben: [[Portfolio-Vorgaben]].
 | 03 | 2.1 / Sitzung 3 | zweiter Projektplan, drei Änderungen, Prinzipien | `…Sitzung03.pdf` | fertig |
 | 04 | 2.2 / Sitzung 4 | Forschungsfrage, vier Hypothesen, Rollen, Plan | `…Sitzung04.pdf` | fertig |
 | 05 | 3.1 / Sitzung 5 | Operationalisierung, Testgütekriterien, blinde Flecken | `…Sitzung05.tex` / `.pdf` | abgegeben 23.11. |
-| 06 | 3.2 / Sitzung 6 | Durchführung, Messwerte, IRR, Planvergleich | `…Sitzung06.tex` / `.pdf` | **gesetzt 29.11.**, 2 Seiten, Abgabe bis 01.12. |
+| 06 | 3.2 / Sitzung 6 | Durchführung, Messwerte, IRR, Planvergleich | `…Sitzung06.tex` / `.pdf` | **gesetzt 29.11.**, 2 Seiten, **abgegeben 30.11.2026, 02:17** |
 | 07 | 4.1 / Sitzung 7 | aggregierte Auswertung, Tests, Effektstärken | `…Sitzung07.tex` / `.pdf` | **gesetzt 29.11.**, 2 Seiten mit drei Boxplots, Abgabe bis 08.12. |
 | 08 | 4.2 / Sitzung 8 | IMRAD-Mini-Artikel, vier Hypothesen, Diskussion | `…Sitzung08.tex` / `.pdf` | **gesetzt 07.12.**, 3 Seiten, Abgabe bis 15.12. |
 | 09 | Sitzung 9 | KI-Tools I | — | Zettel folgt |
