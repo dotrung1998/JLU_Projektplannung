@@ -5,7 +5,7 @@ order: 20
 ---
 
 Trang nào của bộ portfolio đã có, trang nào còn thiếu, và mỗi trang phải làm gì. Đọc trước
-khi gộp cả bộ vào ngày 15.12.
+khi gộp cả bộ vào ngày 15.01.2027.
 
 Gesamtportfolio: zehn Seiten Kernteil, Deckblatt, Anhang, Abgabe in Stud.IP bis Freitag 15.01.2027
 (Sitzung 9, Karte 3). Vorgaben: [[Portfolio-Vorgaben]].

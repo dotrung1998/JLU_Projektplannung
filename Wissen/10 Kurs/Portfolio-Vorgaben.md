@@ -1,6 +1,6 @@
 ---
 titel: Portfolio-Vorgaben
-stand: 2026-11-21
+stand: 2026-12-13
 ---
 
 # Portfolio-Vorgaben

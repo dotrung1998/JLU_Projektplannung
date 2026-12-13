@@ -1,6 +1,6 @@
 ---
 titel: Sitzung 08
-stand: 2026-12-07
+stand: 2026-12-13
 ---
 
 # Sitzung 8 — IMRAD und Diskussion

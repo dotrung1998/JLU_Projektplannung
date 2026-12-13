@@ -1,6 +1,6 @@
 ---
 titel: Status
-stand: 2026-12-07
+stand: 2026-12-13
 ---
 
 # Status

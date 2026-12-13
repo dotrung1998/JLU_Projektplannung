@@ -1,12 +1,12 @@
 ---
 titel: Portfolio Trung
-stand: 2026-12-07
+stand: 2026-12-13
 ---
 
 # Portfolio — Trung Do
 
-Gesamtportfolio: zehn Seiten Kernteil, Deckblatt, Anhang, Abgabe in Stud.IP am letzten
-Termin (15.12.2026). Vorgaben: [[Portfolio-Vorgaben]].
+Gesamtportfolio: zehn Seiten Kernteil, Deckblatt, Anhang, Abgabe in Stud.IP bis Freitag
+15.01.2027 (Sitzung 9, Karte 3). Vorgaben: [[Portfolio-Vorgaben]].
 
 ## Stand je Seite
 
@@ -46,18 +46,17 @@ Bisherige Individualteile:
   Zitierweise nach APA), Abgleich der Kennwerte gegen die aggregierte Tabelle aus 4.1,
   Prüfung der Vorzeichen der Effektstärken.
 
-## Nächste Schritte (konkret)
+## Nächste Schritte
 
-1. **So 22.11.:** **Person C bestätigen.** Der Poll vom 15.11. zeigt dich als
-   „1. Bewertung“, aber Katarina ebenfalls; vor 10:00 klären ([[Rollenvote 15-11]]). Wenn du
-   C bist, beide Schablonen für beide Protokolle ausfüllen ([[Messung 22-11]]).
-2. **Mo 23.11. vor 12:00:** wenn du C bist, eigene Werte in die Rohdaten-Zeile einbringen
-   und gegenprüfen ([[Rohdaten]]).
-3. **erledigt 22.11.:** eigene 3.1 als `.tex` und `.pdf` in `05_Woche`
-   (`PDA_Do_Trung_WS26-27_Sitzung05`), eine Seite; offen ist nur der Upload in Stud.IP.
-4. **bis 01.12.:** 3.2 schreiben, IRR-Werte einsetzen, Planvergleich aus 2.2.
-5. **bis 15.12.:** PDFs aus 01 und 02 erzeugen, alle zehn Seiten zu einem Dokument
-   zusammenführen, Deckblatt und Anhang ergänzen, abgeben.
+1. **PDFs für 1.1 und 1.2 erzeugen.** `tectonic` ist auf dem Rechner installiert, ein Lauf
+   im jeweiligen Ordner erzeugt die PDF (Board-Karte PDF0102).
+2. **4.1 in Stud.IP hochladen.** Die PDF liegt seit 07.12. fertig vor.
+3. **4.2 abgleichen und hochladen**, Frist 15.12.2026 ([[Sitzung 08]]).
+4. **Deckblatt** nach der Vorlage in [[Portfolio-Vorgaben]].
+5. **Anhang** nach [[Anhang-Checkliste]]: beide Protokolle anonymisiert, Schablonen,
+   Rohdatenzeile, IRR-Rechnung.
+6. **Alle zehn Seiten zu einem PDF** mit gleicher Papiergröße und gleichem Stil
+   zusammenführen und bis **15.01.2027** abgeben.
 
 ## Technische Notiz
 

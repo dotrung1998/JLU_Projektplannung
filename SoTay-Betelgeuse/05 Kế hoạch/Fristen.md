@@ -76,8 +76,8 @@ nhận, `Xong` là có bằng chứng. Cột `Hạn` là ngày trong nguồn, kh
 
 - Ngày có giờ (22.11., 10:00 và 13:00, 18:00, 20:00) ghi theo `fristen.json`; ba mốc phụ
   trong ngày 22.11. chỉ có trong bảng kiểm tay.
-- `fristen.json` thiếu `erledigt` ở ba mục (Besprechung 29.11., Sitzung 8, Sitzung 9).
-  Bảng tự động trong `Status.md` vì thế vẫn báo chúng là quá hạn. Bản này ghi theo bằng
-  chứng thật: board và board-export.
+- `fristen.json` thiếu `erledigt` ở một mục (Besprechung 29.11.). Bảng tự động trong
+  `Status.md` vì thế vẫn báo mục này là quá hạn. Bản này ghi theo bằng chứng thật: board
+  và board-export.
 - Giờ chính xác của Abgabe Gesamtportfolio không có trong tài liệu nào. Hạn cuối là
   15.01.2027 (Sitzung 9, Karte 3; [[Offene Entscheidungen]]).

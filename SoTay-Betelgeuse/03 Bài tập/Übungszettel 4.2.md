@@ -34,15 +34,14 @@ beiden anonymisierten Protokolle gehören in den Anhang des Portfolios, nicht in
 | Discussion | Dominik Schmid |
 | Sprachliche Glättung | Trung Do |
 
-Beleg: [[Rollenvote 4.2 (06-12)]]. Die Abschnitte von Sebastian (Introduction, Methods,
-Results) liegen als DOCX im Ordner `08_Woche`; Abstract und Discussion lagen am 13.12. noch
-nicht vor.
+Beleg: [[Rollenvote 4.2 (06-12)]]. Der Entwurf im DOCX (`08_Woche`) enthält Introduction,
+Methods und Results; Abstract und Discussion lagen am 13.12. noch nicht vor.
 
 ## Was die eigene Fassung enthält
 
 - Datei: `08_Woche-Portfolioabgabe/PDA_Do_Trung_WS26-27_Sitzung08.tex` und `.pdf`.
-  Stand 07.12.2026: **drei Seiten**. Am 13.12.2026 überarbeitet: die Abschnitte von
-  Sebastian sind eingearbeitet, der Ton ist einfacher.
+  Stand 07.12.2026: **drei Seiten**. Am 13.12.2026 überarbeitet: der Entwurf aus dem
+  DOCX ist eingearbeitet, der Ton ist einfacher.
 - Aufbau: Zusammenfassung, Einleitung, Material und Methoden, Ergebnisse, Diskussion,
   individueller Abschnitt, Literatur.
 - Zahlen: aggregierte Tabelle und Tests aus [[Übungszettel 4.1]]; Design, Werkzeug und

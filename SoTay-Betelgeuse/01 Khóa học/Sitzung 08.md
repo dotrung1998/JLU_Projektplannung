@@ -133,8 +133,9 @@ Beleg: [[Rollenvote 4.2 (06-12)]].
 Am 13.12. liegen zwei neue Unterlagen im Projektordner: die **Original-PDF des Zettels**
 (`00_Materialien/Übungszettel/PDA_Uebungszettel_8_WiSe26-27.pdf`) und **Sebastians Entwurf**
 (`08_Woche-Portfolioabgabe/Projektplanung Data Analytics.docx`). Der Entwurf enthält
-Introduction, Methods und Results; Discussion, Literaturverzeichnis und individueller
-Abschnitt sind noch leer, im Literaturverzeichnis steht nur Arakawa et al. (2025).
+Introduction, Methods und Results; Abstract, Discussion, Literaturverzeichnis und
+individueller Abschnitt sind noch leer, im Literaturverzeichnis steht nur Arakawa et al.
+(2025).
 
 Zwei Stellen im Entwurf weichen von den eigenen Unterlagen ab und sind vor der Abgabe zu
 klären: die Meetingdauer (**37 Min** im Entwurf, **41 Min** im Protokoll, 10:14–10:55) und
