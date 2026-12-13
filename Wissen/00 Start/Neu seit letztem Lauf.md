@@ -1,26 +1,26 @@
 ---
 titel: Neu seit letztem Lauf
-stand: 2026-12-07
+stand: 2026-12-13
 ---
 
 # Neu seit letztem Lauf
 
-Lauf: 2026-12-07 16:45
+Lauf: 2026-12-13 14:01
 
 ## Neu (0)
 
 _nichts_
 
-## Geändert (1)
+## Geändert (0)
 
-- `Lecture/07_Woche-Portfolioabgabe`
+_nichts_
 
-## Unverändert: 30 Quellen
+## Unverändert: 35 Quellen
 
 ## Abdeckung
 
-- Quellen gesamt: **63**
-- durch Notiz: 45 · manuell beschrieben: 2 · ausgeschlossen: 9 · **unbekannt: 7**
+- Quellen gesamt: **69**
+- durch Notiz: 50 · manuell beschrieben: 2 · ausgeschlossen: 9 · **unbekannt: 8**
 
 **Unbekannt (weder Notiz noch Ausschluss):**
 
@@ -31,6 +31,7 @@ _nichts_
 - `Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/PDA_Do_Trung_WS26-27_Sitzung06.tex`
 - `Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/PDA_Do_Trung_WS26-27_Sitzung07.pdf`
 - `Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/PDA_Do_Trung_WS26-27_Sitzung07.tex`
+- `lernserver.html`
 
 > Diese Dateien tragen möglicherweise Kursinformation und sind noch nicht
 > erfasst. Entweder einlesen oder in `_tools/abdeckung-regeln.json` mit Grund

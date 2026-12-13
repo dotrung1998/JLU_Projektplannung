@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-07 16:45",
+  "stand": "2026-12-13 14:01",
   "dateien": [
     {
       "pfad": ".DS_Store",
@@ -47,6 +47,24 @@
       "pfad": "00_Materialien/Conceptboard-PDF_Exporte/PDA_Sitzung06_Board_linear_WiSe26-27_v1.pdf",
       "status": "notiz",
       "ziel": "20 Sitzungen/Sitzung 06 Board (Quelle).md",
+      "grund": ""
+    },
+    {
+      "pfad": "00_Materialien/Conceptboard-PDF_Exporte/PDA_Sitzung07_Board_linear_WiSe26-27_v1.pdf",
+      "status": "notiz",
+      "ziel": "20 Sitzungen/Sitzung 07 Board (Quelle).md",
+      "grund": ""
+    },
+    {
+      "pfad": "00_Materialien/Conceptboard-PDF_Exporte/PDA_Sitzung08_Board_linear_WiSe26-27_v1.pdf",
+      "status": "notiz",
+      "ziel": "20 Sitzungen/Sitzung 08 Board (Quelle).md",
+      "grund": ""
+    },
+    {
+      "pfad": "00_Materialien/Conceptboard-PDF_Exporte/PDA_Sitzung09_Board_linear_WiSe26-27_v1.pdf",
+      "status": "notiz",
+      "ziel": "20 Sitzungen/Sitzung 09 Board (Quelle).md",
       "grund": ""
     },
     {
@@ -131,6 +149,12 @@
       "pfad": "00_Materialien/Übungszettel/PDA_Uebungszettel_7_WiSe26-27.pdf",
       "status": "notiz",
       "ziel": "20 Sitzungen/Übungszettel 7 (Quelle).md",
+      "grund": ""
+    },
+    {
+      "pfad": "00_Materialien/Übungszettel/PDA_Uebungszettel_8_WiSe26-27.pdf",
+      "status": "notiz",
+      "ziel": "20 Sitzungen/Übungszettel 8 (Quelle).md",
       "grund": ""
     },
     {
@@ -326,6 +350,12 @@
       "grund": ""
     },
     {
+      "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/08_Woche-Portfolioabgabe/Projektplanung Data Analytics.docx",
+      "status": "notiz",
+      "ziel": "40 Portfolio/Abgaben/Sitzung 08 (Quelle).md",
+      "grund": ""
+    },
+    {
       "pfad": "Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/Abb_Boxplot_Genauigkeit.png",
       "status": "unbekannt",
       "ziel": "",
@@ -378,6 +408,12 @@
       "status": "ausgeschlossen",
       "ziel": "",
       "grund": "Archiv enthält ausschließlich die leere Download-Liste archive_filelist.csv, keine Kursinhalte"
+    },
+    {
+      "pfad": "lernserver.html",
+      "status": "unbekannt",
+      "ziel": "",
+      "grund": ""
     }
   ],
   "unbekannt": [
@@ -387,7 +423,8 @@
     "Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/PDA_Do_Trung_WS26-27_Sitzung06.pdf",
     "Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/PDA_Do_Trung_WS26-27_Sitzung06.tex",
     "Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/PDA_Do_Trung_WS26-27_Sitzung07.pdf",
-    "Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/PDA_Do_Trung_WS26-27_Sitzung07.tex"
+    "Lecture_07-MDA-15_Projektplanung_Data_Analytics/Entwurf/PDA_Do_Trung_WS26-27_Sitzung07.tex",
+    "lernserver.html"
   ],
   "ohne_text": [],
   "wochen_mit_dateien": [
@@ -402,9 +439,9 @@
   ],
   "wochen_ohne_frist": [],
   "zaehlung": {
-    "notiz": 45,
+    "notiz": 50,
     "manuell": 2,
     "ausgeschlossen": 9,
-    "unbekannt": 7
+    "unbekannt": 8
   }
 }

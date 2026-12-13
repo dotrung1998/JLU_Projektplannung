@@ -2,11 +2,11 @@
 titel: "Abgabe Sitzung 07"
 quelle: "Lecture/07_Woche-Portfolioabgabe"
 stand: 2026-12-07
-hash: 99775f820161
+hash: 184efd11d656
 automatisch: true
 ---
 
-> Automatisch eingelesen aus `Lecture/07_Woche-Portfolioabgabe` am 2026-12-07. Nicht bearbeiten —
+> Automatisch eingelesen aus `Lecture/07_Woche-Portfolioabgabe` am 2026-12-13. Nicht bearbeiten —
 > inhaltliche Arbeit gehört in die handgeschriebenen Notizen.
 
 # Abgabe Sitzung 07 (Quelle)
@@ -20,7 +20,7 @@ automatisch: true
 | `Abb_Boxplot_Genauigkeit.png` | 18 KB | PNG | Fremddatei |
 | `Abb_Boxplot_Vollstaendigkeit.png` | 18 KB | PNG | Fremddatei |
 | `Abb_Boxplot_Zeitaufwand.png` | 20 KB | PNG | Fremddatei |
-| `PDA_Do_Trung_WS26-27_Sitzung07.pdf` | 238 KB | PDF | eigene Datei |
+| `PDA_Do_Trung_WS26-27_Sitzung07.pdf` | 70 KB | PDF | eigene Datei |
 | `PDA_Do_Trung_WS26-27_Sitzung07.tex` | 7 KB | TEX | eigene Datei |
 | `PDA_Stanzel_Sebastian_WS26-27_Sitzung07.txt` | 3 KB | TXT | Fremddatei |
 | `Projektplanung Data Analytics.docx` | 63 KB | DOCX | Fremddatei |
@@ -45,8 +45,8 @@ _Kein Text extrahiert (Bild). Inhalt noch nicht beschrieben — als offener Punk
 
 ~~~~
 Projektplanung Data Analytics
-                        Übungszettel 4.1 – „Was sagen unsere Ergebnisse und was nicht?“, WiSe 2026/27
-                                            Trung Do | Matrikelnummer: 8229831
+                         Übungszettel 4.1 – „Was sagen unsere Ergebnisse und was nicht?“, WiSe 2026/27
+                                              Trung Do | Matrikelnummer: 8229831
 
 Teil A – Aggregierte Ergebnisdarstellung
 Frage 1: Aggregierte Messwerte aller Gruppen
@@ -55,13 +55,13 @@ Bedingungen vollständige Werte geliefert haben. Deshalb unterscheidet sich N : 
 bei Vollständigkeit und Genauigkeit 16, weil zwei Gruppen keine vollständigen Bewertungen abgegeben haben. Fehlende
 Werte werden nicht ersetzt.
 
-                     Messgröße               Bedingung        N     Mittelwert     Standardabweichung     Median
-                     Zeitaufwand (mm:ss)     manuell         18          84:23                    26:29      76:30
-                     Zeitaufwand (mm:ss)     automatisch     18          51:56                    56:10      28:00
-                     Vollständigkeit (%)     manuell         16          85,74                     8,02      85,26
-                     Vollständigkeit (%)     automatisch     16          91,05                     4,63      91,20
-                     Genauigkeit (%)         manuell         16          89,36                     6,18      89,65
-                     Genauigkeit (%)         automatisch     16          95,35                     3,97      96,55
+                      Messgröße                 Bedingung       N     Mittelwert      Standardabweichung       Median
+                      Zeitaufwand (mm:ss)       manuell         18          84:23                     26:29      76:30
+                      Zeitaufwand (mm:ss)       automatisch     18          51:56                     56:10      28:00
+                      Vollständigkeit (%)       manuell         16          85,74                      8,02      85,26
+                      Vollständigkeit (%)       automatisch     16          91,05                      4,63      91,20
+                      Genauigkeit (%)           manuell         16          89,36                      6,18      89,65
+                      Genauigkeit (%)           automatisch     16          95,35                      3,97      96,55
 
 
 Frage 2: Visualisierung und wichtigste Befunde
@@ -69,7 +69,7 @@ Frage 2: Visualisierung und wichtigste Befunde
 
 
 
-        Boxplots der drei Messgrößen, getrennt nach Bedingung. Linie im Kasten: Median. Dreieck: Mittelwert. Kreise: Ausreißer.
+           Boxplots der drei Messgrößen, getrennt nach Bedingung. Linie im Kasten: Median. Dreieck: Mittelwert. Kreise: Ausreißer.
 
 Der Zeitaufwand liegt automatisch im Mittel und im Median deutlich unter der manuellen Bedingung, die Streuung ist
 dort aber größer und zwei Gruppen liegen mit etwa 180 und 195 Minuten weit über dem Rest. Bei der Vollständigkeit
@@ -85,10 +85,10 @@ die Normalitätsannahme nicht verletzt, dort steht der gepaarte t-Test. Alle Tes
 liegt bei α = 0, 05. Die Effektstärke ist Cohen’s d mit der Signatur d = (Mmanuell − Mautomatisch )/SD, ein positiver Wert
 bedeutet also einen höheren Wert in der manuellen Bedingung.
 
-         Messgröße                N     Shapiro-Wilk (p)     Test                Richtung     p-Wert          d      signifikant
-         Zeitaufwand (mm:ss)      18               0,0459    Wilcoxon            zweiseitig   0,0208    0,6029                ja
-         Vollständigkeit (%)      16               0,2726    t-Test gepaart      zweiseitig   0,0118   −0, 7160               ja
-         Genauigkeit (%)          16               0,4822    t-Test gepaart      zweiseitig   0,0054   −0, 8125               ja
+          Messgröße                 N    Shapiro-Wilk (p)      Test                 Richtung     p-Wert            d     signifikant
+          Zeitaufwand (mm:ss)       18               0,0459    Wilcoxon             zweiseitig   0,0208     0,6029                ja
+          Vollständigkeit (%)       16               0,2726    t-Test gepaart       zweiseitig   0,0118    −0, 7160               ja
+          Genauigkeit (%)           16               0,4822    t-Test gepaart       zweiseitig   0,0054    −0, 8125               ja
 
 
 Alle drei Unterschiede sind statistisch signifikant. Für den Zeitaufwand ergibt sich ein mittlerer Effekt, die automatische
@@ -114,11 +114,10 @@ und das Transkript des Werkzeugs Sprecherwechsel und Fachbegriffe verliert.
 
 Individueller Abschnitt
 Frage 5: Meine Rolle bei diesem Zettel
-Meine Rolle war Person C, eine der beiden unabhängigen Bewertenden. In 3.2 habe ich beide Protokolle mit Schablone
-A und Schablone B bewertet, ohne Abgleich mit Person D. Diese beiden Schablonen sind die Grundlage der Werte, die
-Gruppe 11 in die Rohdatenzeile eingetragen hat, die aggregierte Tabelle mittelt sie mit der zweiten Bewertung. Für diesen
-Zettel habe ich die aggregierte Tabelle gegen die Rohdatentabelle geprüft, vor allem die Bezugsgrößen N = 18 und N = 16
-sowie die Trennung von Mittelwert
+Meine Rolle war Person C, eine der beiden unabhängigen Bewertenden. In 3.2 habe ich beide Protokolle mit Schablone A
+und Schablone B bewertet, ohne Abgleich mit Person D, und diese Schablonen sind die Grundlage der Werte, die Gruppe
+11 in die Rohdatenzeile eingetragen hat. Für diesen Zettel habe ich die aggregierte Tabelle gegen die Rohdatentabelle
+geprüft, vor allem die Bezugsgrößen N = 18 und N = 16, die Trennung von Mittelwert und Median bei den Z
 … (gekürzt)
 ~~~~
 ### PDA_Do_Trung_WS26-27_Sitzung07.tex

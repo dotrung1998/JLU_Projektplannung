@@ -11,7 +11,7 @@ Quelle: Sitzung 1, Karten 6, 7 und 7a ([[Sitzung 01]]).
 
 - **Einzelbeiträge.** Die Antworten eines Übungszettels bilden **eine Seite** im Portfolio.
   Empfohlen 1 DIN-A4-Seite, **höchstens 2 Seiten**, PDF, Abgabe in Stud.IP.
-- **Gesamtportfolio.** Beim letzten Termin (15.12.2026) wird aus den Einzelbeiträgen ein
+- **Gesamtportfolio.** Bis **Freitag 15.01.2027** (Sitzung 9, Karte 3) wird aus den Einzelbeiträgen ein
   Gesamtportfolio erstellt und hochgeladen. Idealer Umfang: **10 Seiten Kernteil +
   Deckblatt + Anhang = 12 Seiten**. Der Anhang darf mehr enthalten.
 - **Prüfungsvorleistung:** mindestens 50 % der Übungsaufgaben gelöst.

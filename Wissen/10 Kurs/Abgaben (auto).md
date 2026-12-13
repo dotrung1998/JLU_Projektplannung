@@ -1,12 +1,12 @@
 ---
 titel: Abgaben (auto)
-stand: 2026-12-07
+stand: 2026-12-13
 automatisch: true
 ---
 
 # Abgaben (automatisch)
 
-Lauf: 2026-12-07 16:45. Quelle: `Lecture_07-MDA-15_Projektplanung_Data_Analytics/`.
+Lauf: 2026-12-13 14:01. Quelle: `Lecture_07-MDA-15_Projektplanung_Data_Analytics/`.
 
 | Woche | Zettel | Fällig | Dateien | Stand |
 |---|---|---|---|---|
@@ -17,9 +17,9 @@ Lauf: 2026-12-07 16:45. Quelle: `Lecture_07-MDA-15_Projektplanung_Data_Analytics
 | 05 | 3.1 | 2026-11-24 | 5 | eigene PDF vorhanden |
 | 06 | 3.2 | 2026-12-01 | 5 | eigene PDF vorhanden |
 | 07 | 4.1 | 2026-12-08 | 7 | eigene PDF vorhanden |
-| 08 | 4.2 | 2026-12-15 | 5 | eigene PDF vorhanden |
+| 08 | 4.2 | 2026-12-15 | 6 | eigene PDF vorhanden |
 | 09 | folgt | — | 0 | leer |
-| 10 | Gesamtportfolio | 2026-12-15 | 0 | leer |
+| 10 | Gesamtportfolio | 2027-01-15 | 0 | leer |
 
 Der Stand zählt nur Dateien im jeweiligen Ordner. Eine Abgabe in Stud.IP ist damit
 nicht nachgewiesen, nur die lokale Sicherung.

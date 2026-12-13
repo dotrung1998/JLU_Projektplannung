@@ -47,6 +47,30 @@
     "v": 2,
     "ziel": "20 Sitzungen/Sitzung 06 Board (Quelle).md"
   },
+  "00_Materialien/Conceptboard-PDF_Exporte/PDA_Sitzung07_Board_linear_WiSe26-27_v1.pdf": {
+    "anhang": "90 Anhänge/Sitzung 07 Board.pdf",
+    "eingelesen": "2026-12-13 14:01",
+    "hash": "5a0038ac9937f433b5fb9b40dca89f694b61121bdc67caca5a3e56c0a4a841bd",
+    "text": true,
+    "v": 2,
+    "ziel": "20 Sitzungen/Sitzung 07 Board (Quelle).md"
+  },
+  "00_Materialien/Conceptboard-PDF_Exporte/PDA_Sitzung08_Board_linear_WiSe26-27_v1.pdf": {
+    "anhang": "90 Anhänge/Sitzung 08 Board.pdf",
+    "eingelesen": "2026-12-13 14:01",
+    "hash": "4ba3b5b44b4ceb070001ff608852d372f65e18fce51021d36b352ff71d691cc9",
+    "text": true,
+    "v": 2,
+    "ziel": "20 Sitzungen/Sitzung 08 Board (Quelle).md"
+  },
+  "00_Materialien/Conceptboard-PDF_Exporte/PDA_Sitzung09_Board_linear_WiSe26-27_v1.pdf": {
+    "anhang": "90 Anhänge/Sitzung 09 Board.pdf",
+    "eingelesen": "2026-12-13 14:01",
+    "hash": "ad6edb6c65bda6eb9c323b65d6b4a1e1c15b978c057f06d748357ea912406ad1",
+    "text": true,
+    "v": 2,
+    "ziel": "20 Sitzungen/Sitzung 09 Board (Quelle).md"
+  },
   "00_Materialien/Entwurf_Projektplan_PDA_WiSe26-27.pdf": {
     "anhang": "90 Anhänge/Projektplan-Vorlage.pdf",
     "eingelesen": "2026-11-21 21:12",
@@ -159,6 +183,14 @@
     "v": 2,
     "ziel": "20 Sitzungen/Übungszettel 7 (Quelle).md"
   },
+  "00_Materialien/Übungszettel/PDA_Uebungszettel_8_WiSe26-27.pdf": {
+    "anhang": "90 Anhänge/Übungszettel 8.pdf",
+    "eingelesen": "2026-12-13 14:01",
+    "hash": "8d352572cb84ec801d6161db0e48387ce9aced6040feaba36fa75f8d92510b92",
+    "text": true,
+    "v": 2,
+    "ziel": "20 Sitzungen/Übungszettel 8 (Quelle).md"
+  },
   "00_Materialien/Übungszettel/PDA_Uebungszettel_8_WiSe26-27.txt": {
     "anhang": "90 Anhänge/Übungszettel 8.txt",
     "eingelesen": "2026-12-07 16:35",
@@ -220,8 +252,8 @@
   },
   "Lecture/07_Woche-Portfolioabgabe": {
     "anhang_dir": "90 Anhänge/Abgaben/Sitzung 07",
-    "eingelesen": "2026-12-07 16:45",
-    "hash": "99775f820161688046cec674aca58e414e069fc770ffb90a53e6b4973fdfd698",
+    "eingelesen": "2026-12-13 14:01",
+    "hash": "184efd11d6566a393aaea7faa3f438f34d6f577e3154910eb4436ce033a14f28",
     "ohne_text": [
       "Abb_Boxplot_Genauigkeit.png",
       "Abb_Boxplot_Vollstaendigkeit.png",
@@ -232,8 +264,8 @@
   },
   "Lecture/08_Woche-Portfolioabgabe": {
     "anhang_dir": "90 Anhänge/Abgaben/Sitzung 08",
-    "eingelesen": "2026-12-07 16:35",
-    "hash": "b5ba3794e92c45b5c3046ca4a7125d4cf5716ebb9d960c2d610d0a729df05af5",
+    "eingelesen": "2026-12-13 14:01",
+    "hash": "e6015a1255006e91d21cbd0f933e60dfd3da74ba3a992a9b72193b08fe9128e3",
     "ohne_text": [
       "Abb_Boxplot_Genauigkeit.png",
       "Abb_Boxplot_Vollstaendigkeit.png",

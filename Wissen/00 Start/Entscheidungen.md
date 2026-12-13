@@ -825,3 +825,41 @@ Wiederholungsfragen zum Stoff.
 **Verworfen.** Das Dashboard erweitern (zwei Zwecke in einer Datei, Statusanzeige und Stoff
 würden sich gegenseitig verdrängen); die Inhalte nur im Vault lassen (kein Nachschlagen und
 keine Suche über die Abgaben hinweg).
+
+## 2026-12-13 — Board-Exporte ab Sitzung 7 eingelesen, Portfolio-Frist ist der 15.01.2027
+
+**Entscheidung.** Die drei Conceptboard-Exporte zu Sitzung 7, 8 und 9 liegen in
+`00_Materialien/Conceptboard-PDF_Exporte/` und sind eingelesen; der Vault hat neue Notizen
+zu [[Sitzung 07]], [[Sitzung 09]] und [[Sitzung 10]], [[Sitzung 08]] ist um die Lehrinhalte
+ergänzt. Die Frist für das Gesamtportfolio wird von 15.12.2026 auf **Freitag, 15.01.2027**
+geändert — in `fristen.json` (id `PORTFOLIO`), in [[Status]], [[Seminarplan]],
+[[Portfolio-Vorgaben]] und [[Offene Entscheidungen]] Punkt 5.
+
+**Grund.** Sitzung 9, Karte 3 nennt beides: „Letzte Sitzung am Dienstag, 15.12.2026" und
+„Abgabe Gesamtportfolio bis Freitag, 15.01.2027". Das ist die erste Quelle mit einem Datum;
+die alte Annahme stützte sich nur auf die Wendung „beim letzten Termin" in den
+Portfoliovorgaben. Der Zettel 4.2 bleibt bei 15.12.2026, das steht auf dem Blatt selbst.
+
+**Verworfen.** 15.12.2026 beibehalten (widerspricht dem Board und hätte die letzte Woche
+unnötig verengt); nur den Vault ändern und `fristen.json` lassen (Statusblock und
+Discord-Bericht hätten weiter den falschen Termin gezeigt).
+
+## 2026-12-13 — 4.2 auf ruhigeren Ton umgestellt, Arakawa als fünfte Quelle
+
+**Entscheidung.** Die eigene 4.2 ist neu gesetzt: kürzere Sätze, alltägliche Wörter, ein
+Gedanke pro Satz, Inhalt vollständig. Neu zitieret wird **Arakawa et al. (2025)** aus
+Sebastians Einleitung (DOI `10.1145/3706599.3706686`, gegen die ACM-Seite geprüft), neu
+enthalten sind **W = 33**, **t(15) = −2,86** und **t(15) = −3,25** aus seinem Ergebnisteil.
+
+**Grund.** Der Zettel verlangt einen lesbaren Artikel, und die Abschnitte der anderen sind
+als Entwurf da; ein einheitlicher, ruhiger Ton ist die eigene Rolle (sprachliche Glättung).
+Die Teststatistiken standen in 4.2 noch nicht, obwohl 4.1 sie belegt.
+
+**Bewusst nicht übernommen.** Sebastians „37 Minuten" und „keine Abweichungen vom Messplan".
+Belegt sind 41 Minuten, 30 Minuten Einrichtung und eine Bewertung mit N = 21; die eigene
+Fassung nennt die Abweichungen weiterhin ([[Rohdaten]], [[Messung 22-11]]).
+
+**Verworfen.** Den Entwurf wörtlich übernehmen (überträgt drei unbelegte Angaben); die
+Abweichungen streichen, um den Text zu glätten (widerspricht dem Zettel, der sie verlangt).
+
+**Grenze.** Abstract und Discussion von Katarina und Dominik lagen am 13.12. noch nicht vor.

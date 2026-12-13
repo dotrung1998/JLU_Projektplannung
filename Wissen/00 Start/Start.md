@@ -132,6 +132,16 @@ für alle Gruppen und wird in Sitzung 7 zusammengeführt ([[Messplan]]).
   Profilfilter, zwölf Quizfragen, Glossar mit Spickzettel und Lesefortschritt.
   Inhalte aus Seminarplan, Status und den eigenen Abgaben, jede Nachricht mit Quelle.
 
+- 13.12.2026: Board-Exporte ab Sitzung 7 eingelesen (`00_Materialien/Conceptboard-PDF_Exporte/`),
+  Übungszettel 8 als PDF und Sebastians 4.2-Entwurf dazu. **Portfolio-Frist ist der
+  15.01.2027** (Sitzung 9, Karte 3), nicht der 15.12.2026; 4.2 bleibt bei 15.12.
+  Eigene 4.2 neu gesetzt: ruhigerer Ton, fünf Quellen, W und t, drei Seiten
+  ([[Entscheidungen]]).
+- 13.12.2026: **Betelgeuse-Fassung des Vaults** in `SoTay-Betelgeuse/` — acht Mục nach
+  ICM-Architektur (je ein Seitenpaar `<Mục>.md` plus Ordner), ein Einstieg `START-HERE.md`,
+  `MAP.md`, `AGENTS.md` und `tools/check.mjs`. Inhalt auf Deutsch, Navigation auf
+  Vietnamesisch; keine Matrikelnummer, keine Kontaktdaten ([[Entscheidungen]]).
+
 ## Landkarte
 
 | Notiz | Inhalt |

@@ -55,12 +55,16 @@ Lesbarkeit/Struktur als blinde Flecken benennen, keine Lösungsvorschläge.
 
 ## 5. Wann genau ist die Portfolio-Abgabe?
 
-**Stand:** offen. Die Unterlagen nennen nur „beim letzten Termin" (15.12.2026) und die
-Abgabe in Stud.IP; eine Uhrzeit steht nirgends.
+**Stand 13.12.2026:** Datum geklärt. **Abgabe Gesamtportfolio bis Freitag, 15.01.2027**
+(Conceptboard Sitzung 9, Karte 3: „Abgabe Gesamtportfolio bis Freitag, 15.01.2027"). Die
+Sitzung am 15.12.2026 ist der letzte Termin des Seminars, nicht der Abgabetermin. Die
+frühere Annahme „beim letzten Termin (15.12.2026)" stützte sich nur auf diese Wendung in
+[[Portfolio-Vorgaben]] und ist damit überholt. Eine **Uhrzeit** steht in keinem Dokument.
 
-**Empfehlung.** Beim Dozenten erfragen und hier mit Datum und Uhrzeit eintragen.
+**Empfehlung.** Die Uhrzeit beim Dozenten erfragen und hier mit Datum eintragen; bis dahin
+gilt der 15.01.2027 als letzter Tag.
 
-**Blockiert:** PLANUNG der letzten Woche, nicht die Arbeit.
+**Blockiert:** nur die Feinplanung der letzten Woche, nicht die Arbeit.
 
 ## 6. Wird die Portfolio-Abgabe als PDF oder als Sammlung hochgeladen?
 

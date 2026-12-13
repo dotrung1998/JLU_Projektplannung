@@ -21,35 +21,49 @@ stand: 2026-12-07
 | Di 08.12.2026 | Abgabe Übungszettel 4.1 (Ordner `07_Woche`) | ☐ |
 | Di 08.12.2026 | Sitzung 9: KI-Tools im akademischen Arbeiten I | ☐ |
 | Di 15.12.2026 | Abgabe Übungszettel 4.2 (Ordner `08_Woche`) — Mini-Artikel | ☐ |
-| Di 15.12.2026 | Sitzung 10: KI-Tools II, Abschluss — **Gesamtportfolio** | ☐ |
+| Di 15.12.2026 | Sitzung 10: KI-Tools II, Abschluss (letzter Termin) | ☐ |
+| Fr 15.01.2027 | Abgabe **Gesamtportfolio** in Stud.IP (Sitzung 9, Karte 3) | ☐ |
 
 Die Abstände rechnet der Block darunter bei jedem Lauf neu; die Tabelle hier ist die
 menschliche Checkliste.
 
 Die genaue Uhrzeit der Portfolio-Abgabe in Stud.IP steht in keinem der vorliegenden
-Dokumente. Letzter Termin ist der 15.12.2026; die Frist vorher beim Dozenten erfragen
+Dokumente. Die Frist ist **Freitag, 15.01.2027** (Sitzung 9, Karte 3); die Uhrzeit vorher beim Dozenten
+  erfragen
 ([[Offene Entscheidungen]]).
 
 <!-- AUTO:START -->
-**Fristen (automatisch, Stand 2026-12-07)**
+**Fristen (automatisch, Stand 2026-12-13)**
 
 | Termin | Was | Abstand | Wer |
 |---|---|---|---|
 | 2026-11-22, 10:00 | Gruppenmeeting Gruppe 11 (Datenerhebung) | erledigt 22.11.2026 | team |
-| 2026-11-23, 12:00 | Rohdaten-Zeile Gruppe 11 im Conceptboard | **überfällig seit 14 T.** | team |
+| 2026-11-23, 12:00 | Rohdaten-Zeile Gruppe 11 im Conceptboard | **überfällig seit 20 T.** | team |
 | 2026-11-24 | Abgabe Übungszettel 3.1 (Ordner 05) | erledigt 23.11.2026 | person |
-| 2026-11-29, 19:00 | Besprechung Gruppe 11 zum Stand von 3.2 und 4.1 | **überfällig seit 8 T.** | team |
+| 2026-11-29, 19:00 | Besprechung Gruppe 11 zum Stand von 3.2 und 4.1 | **überfällig seit 14 T.** | team |
 | 2026-12-01 | Abgabe Übungszettel 3.2 (Ordner 06) und vier IRR-Werte | erledigt 30.11.2026 | person |
-| 2026-12-04, 10:00 | Sitzung 8: IMRAD und Diskussion, digital | **überfällig seit 3 T.** | — |
-| 2026-12-08 | Abgabe Übungszettel 4.1 (Ordner 07) | morgen | person |
-| 2026-12-08 | Sitzung 9: KI-Tools im akademischen Arbeiten I | morgen | — |
-| 2026-12-15 | Abgabe Übungszettel 4.2 (Ordner 08): Mini-Artikel | in 8 Tagen | person |
-| 2026-12-15 | Gesamtportfolio in Stud.IP abgeben | in 8 Tagen | person |
+| 2026-12-04, 10:00 | Sitzung 8: IMRAD und Diskussion, digital | erledigt 04.12.2026 | — |
+| 2026-12-08 | Abgabe Übungszettel 4.1 (Ordner 07) | **überfällig seit 5 T.** | person |
+| 2026-12-08 | Sitzung 9: KI-Tools im akademischen Arbeiten I | erledigt 08.12.2026 | — |
+| 2026-12-15 | Abgabe Übungszettel 4.2 (Ordner 08): Mini-Artikel | in 2 Tagen | person |
+| 2027-01-15 | Gesamtportfolio in Stud.IP abgeben | in 33 Tagen | person |
 
 Board: 13 von 23 Karten erledigt. Details in [[Board]], Quellenstand in [[Abgaben (auto)]].
 <!-- AUTO:END -->
 
 ## Nächste Aktion
+
+**Stand 13.12.2026:** Die drei Conceptboard-Exporte ab Sitzung 7 sind eingelesen
+(`00_Materialien/Conceptboard-PDF_Exporte/`), dazu Übungszettel 8 als PDF und Sebastians
+4.2-Entwurf mit Introduction, Methods und Results (`08_Woche`). Daraus zwei Korrekturen:
+das **Gesamtportfolio ist bis Freitag 15.01.2027** abzugeben (Sitzung 9, Karte 3), und
+**Sitzung 8 hat IMRAD gelehrt** ([[Sitzung 08]], [[Sitzung 07]], [[Sitzung 09]]). Die eigene
+4.2 ist neu gesetzt: ruhigerer Ton, kürzere Sätze, Arakawa et al. (2025) als fünfte Quelle,
+$W = 33$ und $t(15) = -2{,}86$ / $-3{,}25$ aus Sebastians Ergebnisteil; die vier
+Abweichungen vom Messplan bleiben ausdrücklich benannt (`08_Woche`, **drei Seiten**, keine
+Overfull-Warnung). Neu daneben: die Betelgeuse-Fassung des Vaults in `SoTay-Betelgeuse/`.
+**Nächstes:** Abstract (Katarina) und Discussion (Dominik) einsammeln, abgleichen, 4.2 in
+Stud.IP hochladen.
 
 **Stand 07.12.2026:** Übungszettel 8 ist eingelesen, es ist **Zettel 4.2 „Der
 wissenschaftliche Artikel“** (Abgabe **15.12.**, 2–3 Seiten, Obergrenze 4). Die
@@ -210,7 +224,7 @@ Die deutsche Sprechfassung für die Zusammenfassung der Sitzungen 2 und 3 liegt 
 | 05 | 3.1 „Wie messen wir, ob unsere Hypothese stimmt?" | 24.11.2026 | `…Sitzung05.tex` / `.pdf` | **abgegeben 23.11.** (korrekte PDF; falsche Datei noch im Ordner) |
 | 06 | 3.2 „Wir setzen um und dokumentieren." | 01.12.2026 | `…Sitzung06.tex` / `.pdf` | **gesetzt 29.11., überarbeitet 30.11.** (30/60 Min., eine Tabelle, 2 Seiten), **abgegeben 30.11.2026, 02:17** |
 | 07 | 4.1 „Was sagen unsere Ergebnisse und was nicht?" | 08.12.2026 | `…Sitzung07.tex` / `.pdf` | **gesetzt 29.11.**, Abgabe in Stud.IP offen; 07.12. gegen Sebastians 4.1-docx geprüft, Kennwerte identisch; Frage 5 gestrafft, PDF neu gebaut |
-| 08 | 4.2 „Der wissenschaftliche Artikel" | 15.12.2026 | `…Sitzung08.tex` / `.pdf` | **gesetzt 07.12.**, 3 Seiten, Abgabe in Stud.IP offen |
+| 08 | 4.2 „Der wissenschaftliche Artikel" | 15.12.2026 | `…Sitzung08.tex` / `.pdf` | **gesetzt 07.12., überarbeitet 13.12.** (ruhigerer Ton, Arakawa et al. 2025, W und t, vier Abweichungen offengelegt), 3 Seiten, Abgabe in Stud.IP offen |
 
 Für das Gesamtportfolio braucht jede Seite eine PDF. Aus 01 und 02 lässt sich mit
 `tectonic` eine erzeugen; das ist vor der Portfolio-Abgabe zu erledigen

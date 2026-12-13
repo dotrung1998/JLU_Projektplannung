@@ -40,6 +40,7 @@
   {
     "id": "SITZUNG08",
     "datum": "2026-12-04T10:00",
+    "erledigt": "2026-12-04",
     "titel": "Sitzung 8: IMRAD und Diskussion, digital",
     "wer": "—",
     "detail": "verschoben vom 01.12.2026"
@@ -54,6 +55,7 @@
   {
     "id": "SITZUNG09",
     "datum": "2026-12-08",
+    "erledigt": "2026-12-08",
     "titel": "Sitzung 9: KI-Tools im akademischen Arbeiten I",
     "wer": "—",
     "detail": "Übungszettel folgt"
@@ -67,9 +69,9 @@
   },
   {
     "id": "PORTFOLIO",
-    "datum": "2026-12-15",
+    "datum": "2027-01-15",
     "titel": "Gesamtportfolio in Stud.IP abgeben",
     "wer": "person",
-    "detail": "zehn Seiten Kernteil, Deckblatt, Anhang; Uhrzeit nicht dokumentiert"
+    "detail": "zehn Seiten Kernteil, Deckblatt, Anhang; Frist aus Sitzung 9, Karte 3; Uhrzeit nicht dokumentiert"
   }
 ]

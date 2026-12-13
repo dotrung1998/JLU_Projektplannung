@@ -6,6 +6,14 @@ titel: Ingest Log
 
 | Zeitpunkt | Aktion | Quelle | Ziel |
 |---|---|---|---|
+| 2026-12-13 14:01 | entfernt | `00_Materialien/Conceptboard-PDF_Exporte/.DS_Store` | `90 Anhänge/.DS Store (Quelle).md` |
+| 2026-12-13 14:01 | neu | `00_Materialien/Conceptboard-PDF_Exporte/.DS_Store` | `90 Anhänge/.DS Store (Quelle).md` |
+| 2026-12-13 14:01 | neu | `00_Materialien/Conceptboard-PDF_Exporte/PDA_Sitzung07_Board_linear_WiSe26-27_v1.pdf` | `20 Sitzungen/Sitzung 07 Board (Quelle).md` |
+| 2026-12-13 14:01 | neu | `00_Materialien/Conceptboard-PDF_Exporte/PDA_Sitzung08_Board_linear_WiSe26-27_v1.pdf` | `20 Sitzungen/Sitzung 08 Board (Quelle).md` |
+| 2026-12-13 14:01 | neu | `00_Materialien/Conceptboard-PDF_Exporte/PDA_Sitzung09_Board_linear_WiSe26-27_v1.pdf` | `20 Sitzungen/Sitzung 09 Board (Quelle).md` |
+| 2026-12-13 14:01 | neu | `00_Materialien/Übungszettel/PDA_Uebungszettel_8_WiSe26-27.pdf` | `20 Sitzungen/Übungszettel 8 (Quelle).md` |
+| 2026-12-13 14:01 | geändert | `Lecture/07_Woche-Portfolioabgabe` | `40 Portfolio/Abgaben/Sitzung 07 (Quelle).md` |
+| 2026-12-13 14:01 | geändert | `Lecture/08_Woche-Portfolioabgabe` | `40 Portfolio/Abgaben/Sitzung 08 (Quelle).md` |
 | 2026-12-07 16:45 | geändert | `Lecture/07_Woche-Portfolioabgabe` | `40 Portfolio/Abgaben/Sitzung 07 (Quelle).md` |
 | 2026-12-07 16:35 | neu | `00_Materialien/Übungszettel/PDA_Uebungszettel_8_WiSe26-27.txt` | `20 Sitzungen/Übungszettel 8 (Quelle).md` |
 | 2026-12-07 16:35 | neu | `Lecture/08_Woche-Portfolioabgabe` | `40 Portfolio/Abgaben/Sitzung 08 (Quelle).md` |
