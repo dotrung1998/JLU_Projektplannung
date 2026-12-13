@@ -2,6 +2,7 @@
 title: "Bảng nguồn"
 icon: "🗂"
 order: 10
+fullWidth: true
 ---
 
 Trang nào lấy thông tin từ file nào. Dùng khi cần kiểm một con số, hoặc khi một file nguồn
