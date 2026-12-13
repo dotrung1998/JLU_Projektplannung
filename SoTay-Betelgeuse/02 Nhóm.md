@@ -3,7 +3,6 @@ title: "02 Nhóm"
 icon: "👥"
 order: 20
 ---
-
 Gruppe 11: sáu người, vai A–D, cách đo, biên bản, số liệu thô và độ tin cậy giữa hai
 người chấm.
 
