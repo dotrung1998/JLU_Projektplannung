@@ -5,7 +5,6 @@ stand: 2026-10-12
 hash: b5a0c6b21f8a
 automatisch: true
 ---
-
 > Automatisch eingelesen aus `00_Materialien/Portfoliovorlage_Spezialisierungsmodul_WiSe26-27.pdf` am 2026-11-21. Nicht bearbeiten —
 > inhaltliche Arbeit gehört in die handgeschriebenen Notizen.
 
@@ -15,7 +14,7 @@ Anhang: `90 Anhänge/Portfoliovorlage Spezialisierungsmodul.pdf`
 
 ## Inhalt (automatisch extrahiert)
 
-~~~~
+```
 Spezialisierungsmodul - Portfoliovorlage mit Erläuterungen
 
 
@@ -150,4 +149,4 @@ Betreuende          Personen:      [Titel]   [Vorname]              [Name]      
 (Institut/Arbeitsgruppe/Fachbereich/Unternehmen)]
 Semester: [Beispiel: WiSe 26
 … (gekürzt)
-~~~~
+```
