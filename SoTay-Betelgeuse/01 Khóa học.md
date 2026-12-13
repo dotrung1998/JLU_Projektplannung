@@ -3,7 +3,6 @@ title: "01 Khóa học"
 icon: "🎓"
 order: 10
 ---
-
 Mười buổi của seminar Projektplanung Data Analytics, khung môn học và seminar plan.
 Mỗi trang một buổi: nội dung, việc phải làm, bài nộp tương ứng.
 
